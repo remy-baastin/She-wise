@@ -1,0 +1,221 @@
+"""
+MongoDB Database Service for SHE-AGENT
+Handles user personas, income plans, and cached responses
+"""
+
+from pymongo import MongoClient
+from datetime import datetime
+import os
+
+class DatabaseService:
+    def __init__(self):
+        self.client = None
+        self.db = None
+        self._connect()
+    
+    def _connect(self):
+        """Connect to MongoDB"""
+        try:
+            mongodb_uri = os.environ.get("MONGODB_URI", "mongodb://localhost:27017/she-agent")
+            self.client = MongoClient(mongodb_uri)
+            self.db = self.client.get_database()
+            print("✅ Connected to MongoDB")
+        except Exception as e:
+            print(f"❌ MongoDB connection failed: {e}")
+            self.db = None
+    
+    def is_connected(self):
+        """Check if database is connected"""
+        return self.db is not None
+    
+    # ==================== USER PERSONAS ====================
+    
+    def save_persona(self, user_id: str, persona: dict) -> bool:
+        """Save or update user persona"""
+        if not self.is_connected():
+            return False
+        
+        try:
+            persona['user_id'] = user_id
+            persona['updated_at'] = datetime.now()
+            
+            self.db.personas.update_one(
+                {'user_id': user_id},
+                {'$set': persona},
+                upsert=True
+            )
+            return True
+        except Exception as e:
+            print(f"Error saving persona: {e}")
+            return False
+    
+    def get_persona(self, user_id: str) -> dict:
+        """Get user persona by ID"""
+        if not self.is_connected():
+            return None
+        
+        try:
+            return self.db.personas.find_one({'user_id': user_id}, {'_id': 0})
+        except Exception as e:
+            print(f"Error getting persona: {e}")
+            return None
+    
+    # ==================== INCOME PLANS ====================
+    
+    def save_plan(self, user_id: str, plan: dict) -> bool:
+        """Save user's income plan"""
+        if not self.is_connected():
+            return False
+        
+        try:
+            plan_doc = {
+                'user_id': user_id,
+                'plan': plan,
+                'created_at': datetime.now(),
+                'status': 'active'
+            }
+            
+            self.db.plans.insert_one(plan_doc)
+            return True
+        except Exception as e:
+            print(f"Error saving plan: {e}")
+            return False
+    
+    def get_plan(self, user_id: str) -> dict:
+        """Get latest plan for user"""
+        if not self.is_connected():
+            return None
+        
+        try:
+            return self.db.plans.find_one(
+                {'user_id': user_id},
+                {'_id': 0},
+                sort=[('created_at', -1)]
+            )
+        except Exception as e:
+            print(f"Error getting plan: {e}")
+            return None
+    
+    def get_user_plans(self, user_id: str, limit: int = 10) -> list:
+        """Get all plans for a user"""
+        if not self.is_connected():
+            return []
+        
+        try:
+            cursor = self.db.plans.find(
+                {'user_id': user_id},
+                {'_id': 0}
+            ).sort('created_at', -1).limit(limit)
+            return list(cursor)
+        except Exception as e:
+            print(f"Error getting plans: {e}")
+            return []
+    
+    # ==================== CACHED RESPONSES ====================
+    
+    def cache_response(self, cache_key: str, response: dict, ttl_hours: int = 24) -> bool:
+        """Cache an API response"""
+        if not self.is_connected():
+            return False
+        
+        try:
+            cache_doc = {
+                'cache_key': cache_key,
+                'response': response,
+                'created_at': datetime.now(),
+                'ttl_hours': ttl_hours
+            }
+            
+            self.db.cache.update_one(
+                {'cache_key': cache_key},
+                {'$set': cache_doc},
+                upsert=True
+            )
+            return True
+        except Exception as e:
+            print(f"Error caching response: {e}")
+            return False
+    
+    def get_cached_response(self, cache_key: str) -> dict:
+        """Get cached response if not expired"""
+        if not self.is_connected():
+            return None
+        
+        try:
+            cached = self.db.cache.find_one({'cache_key': cache_key})
+            if cached:
+                # Check if expired
+                age_hours = (datetime.now() - cached['created_at']).total_seconds() / 3600
+                if age_hours < cached.get('ttl_hours', 24):
+                    return cached['response']
+                else:
+                    # Delete expired cache
+                    self.db.cache.delete_one({'cache_key': cache_key})
+            return None
+        except Exception as e:
+            print(f"Error getting cached response: {e}")
+            return None
+    
+    # ==================== ANALYTICS ====================
+    
+    def log_skill_analysis(self, user_id: str, skill: str, skill_level: str) -> bool:
+        """Log skill analysis for analytics"""
+        if not self.is_connected():
+            return False
+        
+        try:
+            log_doc = {
+                'user_id': user_id,
+                'skill': skill,
+                'skill_level': skill_level,
+                'timestamp': datetime.now()
+            }
+            self.db.skill_analytics.insert_one(log_doc)
+            return True
+        except Exception as e:
+            print(f"Error logging analytics: {e}")
+            return False
+    
+    def get_skill_stats(self) -> dict:
+        """Get aggregated skill statistics"""
+        if not self.is_connected():
+            return {}
+        
+        try:
+            pipeline = [
+                {'$group': {
+                    '_id': '$skill',
+                    'count': {'$sum': 1}
+                }},
+                {'$sort': {'count': -1}},
+                {'$limit': 10}
+            ]
+            
+            results = list(self.db.skill_analytics.aggregate(pipeline))
+            return {item['_id']: item['count'] for item in results}
+        except Exception as e:
+            print(f"Error getting stats: {e}")
+            return {}
+    
+    # ==================== FEEDBACK ====================
+    
+    def save_feedback(self, user_id: str, feedback: dict) -> bool:
+        """Save user feedback"""
+        if not self.is_connected():
+            return False
+        
+        try:
+            feedback_doc = {
+                'user_id': user_id,
+                'feedback': feedback,
+                'timestamp': datetime.now()
+            }
+            self.db.feedback.insert_one(feedback_doc)
+            return True
+        except Exception as e:
+            print(f"Error saving feedback: {e}")
+            return False
+
+
+# Create singleton instance
+db_service = DatabaseService()
