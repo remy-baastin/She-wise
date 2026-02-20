@@ -18,6 +18,18 @@ body {
     rgb(var(--background-end-rgb)) 100%
   );
   min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Main content padding for fixed navbar */
+main {
+  position: relative;
+  z-index: 0;
+}
+
+/* Smooth transitions */
+* {
+  @apply transition-colors duration-200;
 }
 
 @layer components {

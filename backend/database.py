@@ -215,7 +215,237 @@ class DatabaseService:
         except Exception as e:
             print(f"Error saving feedback: {e}")
             return False
-
-
-# Create singleton instance
-db_service = DatabaseService()
+    
+    # ==================== SCHEME APPLICATIONS ====================
+    
+    def save_application(self, application: dict) -> bool:
+        """Save scheme application"""
+        if not self.is_connected():
+            return False
+        
+        try:
+            application['saved_at'] = datetime.now()
+            self.db.applications.insert_one(application)
+            return True
+        except Exception as e:
+            print(f"Error saving application: {e}")
+            return False
+    
+    def get_application(self, application_id: str) -> dict:
+        """Get application by ID"""
+        if not self.is_connected():
+            return None
+        
+        try:
+            return self.db.applications.find_one(
+                {'applicationId': application_id},
+                {'_id': 0}
+            )
+        except Exception as e:
+            print(f"Error getting application: {e}")
+            return None
+    
+    def get_user_applications(self, user_id: str) -> list:
+        """Get all applications for a user"""
+        if not self.is_connected():
+            return []
+        
+        try:
+            return list(self.db.applications.find(
+                {'userId': user_id},
+                {'_id': 0}
+            ).sort('createdAt', -1))
+        except Exception as e:
+            print(f"Error getting applications: {e}")
+            return []
+    
+    def update_application_status(self, application_id: str, status: str, notes: str = "") -> bool:
+        """Update application status"""
+        if not self.is_connected():
+            return False
+        
+        try:
+            update_data = {
+                'status': status,
+                'updatedAt': datetime.now()
+            }
+            if notes:
+                update_data['notes'] = notes
+            
+            self.db.applications.update_one(
+                {'applicationId': application_id},
+                {'$set': update_data}
+            )
+            return True
+        except Exception as e:
+            print(f"Error updating application: {e}")
+            return False
+    
+    # ==================== RECOMMENDATIONS ====================
+    
+    def save_recommendations(self, user_id: str, recommendations: dict) -> bool:
+        """Save AI recommendations for user"""
+        if not self.is_connected():
+            return False
+        
+        try:
+            rec_doc = {
+                'userId': user_id,
+                'recommendations': recommendations,
+                'createdAt': datetime.now(),
+                'status': 'active'
+            }
+            self.db.recommendations.insert_one(rec_doc)
+            return True
+        except Exception as e:
+            print(f"Error saving recommendations: {e}")
+            return False
+    
+    def get_latest_recommendations(self, user_id: str) -> dict:
+        """Get latest recommendations for user"""
+        if not self.is_connected():
+            return None
+        
+        try:
+            return self.db.recommendations.find_one(
+                {'userId': user_id},
+                {'_id': 0},
+                sort=[('createdAt', -1)]
+            )
+        except Exception as e:
+            print(f"Error getting recommendations: {e}")
+            return None    
+    # ==================== SAVED SCHEMES ====================
+    
+    def save_scheme_to_profile(self, user_id: str, scheme_id: str, scheme_data: dict) -> bool:
+        """Save scheme to user's profile"""
+        if not self.is_connected():
+            return False
+        
+        try:
+            # Check if already saved to prevent duplicates
+            existing = self.db.saved_schemes.find_one({
+                'userId': user_id,
+                'schemeId': scheme_id
+            })
+            
+            if existing:
+                return False  # Already saved
+            
+            saved_scheme = {
+                'userId': user_id,
+                'schemeId': scheme_id,
+                'schemeName': scheme_data.get('name', ''),
+                'eligibilityScore': scheme_data.get('eligibilityScore', 0),
+                'savedAt': datetime.now(),
+                'schemeData': scheme_data
+            }
+            self.db.saved_schemes.insert_one(saved_scheme)
+            return True
+        except Exception as e:
+            print(f"Error saving scheme: {e}")
+            return False
+    
+    def get_saved_schemes(self, user_id: str) -> list:
+        """Get all saved schemes for a user"""
+        if not self.is_connected():
+            return []
+        
+        try:
+            return list(self.db.saved_schemes.find(
+                {'userId': user_id},
+                {'_id': 0}
+            ).sort('savedAt', -1))
+        except Exception as e:
+            print(f"Error getting saved schemes: {e}")
+            return []
+    
+    def remove_saved_scheme(self, user_id: str, scheme_id: str) -> bool:
+        """Remove saved scheme from user's profile"""
+        if not self.is_connected():
+            return False
+        
+        try:
+            result = self.db.saved_schemes.delete_one({
+                'userId': user_id,
+                'schemeId': scheme_id
+            })
+            return result.deleted_count > 0
+        except Exception as e:
+            print(f"Error removing saved scheme: {e}")
+            return False
+    
+    def update_scheme_eligibility(self, user_id: str, scheme_id: str, new_score: int) -> bool:
+        """Update eligibility score for saved scheme"""
+        if not self.is_connected():
+            return False
+        
+        try:
+            self.db.saved_schemes.update_one(
+                {'userId': user_id, 'schemeId': scheme_id},
+                {'$set': {
+                    'eligibilityScore': new_score,
+                    'recalculatedAt': datetime.now()
+                }}
+            )
+            return True
+        except Exception as e:
+            print(f"Error updating eligibility: {e}")
+            return False
+    
+    # ==================== APPLICATION TRACKING ====================
+    
+    def track_application_status(self, user_id: str, scheme_id: str, status: str, scheme_data: dict = None) -> bool:
+        """Track application status for a scheme"""
+        if not self.is_connected():
+            return False
+        
+        try:
+            tracking_data = {
+                'userId': user_id,
+                'schemeId': scheme_id,
+                'status': status,
+                'lastUpdated': datetime.now()
+            }
+            
+            if scheme_data:
+                tracking_data['schemeName'] = scheme_data.get('name', '')
+            
+            # Upsert - update if exists, insert if not
+            self.db.application_tracking.update_one(
+                {'userId': user_id, 'schemeId': scheme_id},
+                {'$set': tracking_data},
+                upsert=True
+            )
+            return True
+        except Exception as e:
+            print(f"Error tracking application: {e}")
+            return False
+    
+    def get_application_tracking(self, user_id: str) -> list:
+        """Get all tracked applications for a user"""
+        if not self.is_connected():
+            return []
+        
+        try:
+            return list(self.db.application_tracking.find(
+                {'userId': user_id},
+                {'_id': 0}
+            ).sort('lastUpdated', -1))
+        except Exception as e:
+            print(f"Error getting tracked applications: {e}")
+            return []
+    
+    def get_tracked_application(self, user_id: str, scheme_id: str) -> dict:
+        """Get tracking info for specific application"""
+        if not self.is_connected():
+            return None
+        
+        try:
+            return self.db.application_tracking.find_one(
+                {'userId': user_id, 'schemeId': scheme_id},
+                {'_id': 0}
+            )
+        except Exception as e:
+            print(f"Error getting tracked application: {e}")
+            return None

@@ -1,0 +1,32 @@
+{
+  "trained": "2026-02-19T11:47:54.977802",
+  "data_records": 2000,
+  "models": {
+    "skill_demand": {
+      "type": "LogisticRegression",
+      "accuracy": 0.933,
+      "f1_score": 0.9006614251665546,
+      "classes": [
+        "High",
+        "Medium",
+        NaN
+      ],
+      "hyperparameters": {
+        "C": 0.1,
+        "max_iter": 100
+      }
+    },
+    "readiness_score": {
+      "type": "LinearRegression",
+      "r2_score": 1.0,
+      "mae": 4.960476474025199e-16,
+      "features": [
+        "age",
+        "digitalLiteracyScore",
+        "experienceYears",
+        "capital",
+        "demandScore"
+      ]
+    }
+  }
+}

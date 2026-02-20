@@ -444,6 +444,147 @@ def mentor_feedback():
     except Exception as e:
         return jsonify({"error": str(e)}), 500
 
+@app.route('/api/mentor/chat', methods=['POST'])
+def mentor_chat():
+    """Handle conversational chat with AI mentor"""
+    try:
+        data = request.json
+        message = data.get('message', '')
+        profile = data.get('profile', {})
+        conversation_history = data.get('conversationHistory', [])
+        
+        # Check if Gemini API key is configured
+        if not GEMINI_API_KEY:
+            return jsonify({
+                "status": "error",
+                "response": "⚠️ AI Mentor is not configured yet. To enable this feature, please add your Google Gemini API key to the backend/.env file.\n\n**How to get an API key:**\n1. Visit https://makersuite.google.com/app/apikey\n2. Create a free API key\n3. Add it to backend/.env as: GEMINI_API_KEY=your_key_here\n4. Restart the backend server\n\nFor now, you can use the Business Guide, Health Score, and other features!"
+            }), 200
+        
+        model = get_gemini_model()
+        
+        # Build context from profile
+        context = ""
+        if profile:
+            context = f"""
+User Profile:
+- Name: {profile.get('name', 'User')}
+- Business Stage: {profile.get('businessStage', 'Not specified')}
+- Available Capital: ₹{profile.get('capital', 0)}
+- Work Hours/Day: {profile.get('workHours', 0)}
+- Location: {profile.get('locationType', 'Not specified')}
+- Risk Tolerance: {profile.get('riskTolerance', 'Medium')}
+"""
+        
+        # Build conversation history
+        history_context = ""
+        if conversation_history:
+            history_context = "\n\nRecent conversation:\n"
+            for msg in conversation_history[-5:]:  # Last 5 messages
+                role = "User" if msg.get('role') == 'user' else "You (AI Mentor)"
+                history_context += f"{role}: {msg.get('content', '')}\n"
+        
+        prompt = f"""You are a supportive, encouraging AI Business Mentor for women entrepreneurs in India.
+
+{context}
+
+{history_context}
+
+User's current question: {message}
+
+Provide helpful, practical advice in a warm and encouraging tone. Include:
+1. A direct answer to their question
+2. 2-3 actionable next steps
+3. Encouragement and positive reinforcement
+
+Keep your response conversational, clear, and under 200 words. Use simple language that's easy to understand.
+"""
+        
+        response = model.generate_content(prompt)
+        
+        return jsonify({
+            "status": "success",
+            "response": response.text
+        })
+        
+    except Exception as e:
+        print(f"Error in mentor chat: {str(e)}")
+        return jsonify({
+            "status": "error",
+            "response": "I'm having trouble connecting right now. Could you please try again in a moment?"
+        }), 500
+
+
+@app.route('/api/business-guidance', methods=['POST'])
+def get_business_guidance():
+    """Generate personalized business guidance based on user profile and skills"""
+    try:
+        from business_guidance import generate_personalized_guidance
+        
+        data = request.json
+        profile = data.get('profile', {})
+        
+        # Generate personalized guidance based on skill
+        guidance = generate_personalized_guidance(profile)
+        
+        # Calculate additional metrics
+        capital = profile.get('capital', 10000)
+        location = profile.get('locationType', 'semi-urban')
+        risk_tolerance = profile.get('riskTolerance', 'medium')
+        
+        # Health score calculation
+        health_score = calculate_business_health_score({
+            'capital': capital,
+            'location': location,
+            'skill': guidance.get('skill', 'General'),
+            'risk_tolerance': risk_tolerance
+        })
+        
+        guidance['healthScore'] = health_score
+        
+        return jsonify({
+            "status": "success",
+            "guidance": guidance,
+            "generated_at": datetime.now().isoformat()
+        })
+        
+    except Exception as e:
+        print(f"Error generating business guidance: {str(e)}")
+        return jsonify({
+            "status": "error",
+            "message": "Could not generate guidance"
+        }), 500
+
+
+def calculate_business_health_score(profile):
+    """Calculate business health score based on profile"""
+    score = 60  # Base score
+    
+    # Capital availability adds to score
+    capital = profile.get('capital', 0)
+    if capital > 50000:
+        score += 15
+    elif capital > 20000:
+        score += 10
+    elif capital > 10000:
+        score += 5
+    
+    # Location factor
+    location = profile.get('location', 'rural')
+    if location == 'urban':
+        score += 10
+    elif location == 'semi-urban':
+        score += 5
+    
+    # Risk tolerance
+    risk = profile.get('risk_tolerance', 'medium')
+    if risk == 'medium':
+        score += 5
+    elif risk == 'high':
+        score += 8
+    
+    return min(100, max(0, score))
+
+
 @app.route('/api/save-persona', methods=['POST'])
 def save_persona():
     """Save user persona for personalized experience"""
@@ -658,5 +799,511 @@ def complete_onboarding():
         print(traceback.format_exc())
         return jsonify({"error": str(e), "traceback": traceback.format_exc()}), 500
 
+
+# ==================== AI BUSINESS STRATEGIST ENDPOINTS ====================
+
+@app.route('/api/strategist/analyze', methods=['POST'])
+def analyze_user_profile():
+    """
+    Analyze user profile and return AI-powered business recommendations
+    """
+    try:
+        from strategist import BusinessStrategist
+        from database import db_service
+        
+        data = request.get_json()
+        user_id = data.get('user_id', 'anonymous')
+        user_profile = data.get('profile', {})
+        
+        # Get Gemini model
+        model = get_gemini_model()
+        if not model:
+            return jsonify({"error": "AI model not available"}), 503
+        
+        # Initialize strategist
+        strategist = BusinessStrategist(model)
+        
+        # Generate recommendations
+        recommendations = strategist.analyze_user_profile(user_profile)
+        
+        # Add financial projections
+        projections = strategist.calculate_financial_projections(user_profile)
+        recommendations['financialProjections'] = projections
+        
+        # Get applicable schemes
+        schemes = strategist.get_scheme_recommendations(user_profile)
+        recommendations['applicableSchemes'] = schemes
+        
+        # Save recommendations to database
+        if db_service.is_connected():
+            db_service.save_recommendations(user_id, recommendations)
+        
+        return jsonify({
+            "status": "success",
+            "recommendations": recommendations,
+            "message": "Analysis complete - review recommendations below"
+        })
+        
+    except Exception as e:
+        import traceback
+        print(f"Error in analyze_user_profile: {str(e)}")
+        print(traceback.format_exc())
+        return jsonify({"error": str(e)}), 500
+
+
+@app.route('/api/strategist/recommendations/<user_id>', methods=['GET'])
+def get_recommendations(user_id):
+    """
+    Get stored recommendations for a user
+    """
+    try:
+        from database import db_service
+        
+        recommendations = db_service.get_latest_recommendations(user_id)
+        
+        if not recommendations:
+            return jsonify({"error": "No recommendations found"}), 404
+        
+        return jsonify({
+            "status": "success",
+            "recommendations": recommendations
+        })
+        
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+
+
+# ==================== SCHEME APPLICATION ENDPOINTS ====================
+
+@app.route('/api/schemes/apply', methods=['POST'])
+def apply_scheme():
+    """
+    Create official government scheme application
+    """
+    try:
+        from scheme_applications import SchemeApplicationManager
+        from database import db_service
+        
+        data = request.get_json()
+        user_id = data.get('user_id')
+        scheme_code = data.get('scheme_code')
+        user_data = data.get('user_data', {})
+        
+        if not user_id or not scheme_code:
+            return jsonify({"error": "user_id and scheme_code required"}), 400
+        
+        # Initialize application manager
+        app_manager = SchemeApplicationManager(db_service)
+        
+        # Create application
+        result = app_manager.create_application(user_id, scheme_code, user_data)
+        
+        return jsonify(result)
+        
+    except Exception as e:
+        import traceback
+        print(f"Error in apply_scheme: {str(e)}")
+        return jsonify({"error": str(e)}), 500
+
+
+@app.route('/api/applications/<application_id>', methods=['GET'])
+def get_application_status(application_id):
+    """
+    Get status of a scheme application
+    """
+    try:
+        from database import db_service
+        
+        application = db_service.get_application(application_id)
+        
+        if not application:
+            return jsonify({"error": "Application not found"}), 404
+        
+        return jsonify({
+            "status": "success",
+            "application": application
+        })
+        
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+
+
+@app.route('/api/applications/user/<user_id>', methods=['GET'])
+def get_user_applications(user_id):
+    """
+    Get all applications for a user
+    """
+    try:
+        from database import db_service
+        
+        applications = db_service.get_user_applications(user_id)
+        
+        return jsonify({
+            "status": "success",
+            "applications": applications,
+            "count": len(applications)
+        })
+        
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+
+
+@app.route('/api/applications/<application_id>/submit', methods=['POST'])
+def submit_application(application_id):
+    """
+    Submit application with documents
+    """
+    try:
+        from scheme_applications import SchemeApplicationManager
+        from database import db_service
+        
+        data = request.get_json()
+        documents = data.get('documents', [])
+        
+        app_manager = SchemeApplicationManager(db_service)
+        result = app_manager.submit_application(application_id, documents)
+        
+        # Update status in database
+        db_service.update_application_status(
+            application_id,
+            "submitted",
+            f"Application submitted with {len(documents)} documents"
+        )
+        
+        return jsonify(result)
+        
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+
+
+@app.route('/api/schemes/list', methods=['GET'])
+def get_all_schemes():
+    """
+    Get list of all available government schemes
+    """
+    try:
+        from strategist import BusinessStrategist
+        
+        # Get Gemini model (just to use existing infrastructure)
+        model = get_gemini_model()
+        
+        strategist = BusinessStrategist(model)
+        schemes = strategist.get_scheme_recommendations({})
+        
+        return jsonify({
+            "status": "success",
+            "schemes": schemes,
+            "count": len(schemes)
+        })
+        
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+
+
+@app.route('/api/schemes/track-click', methods=['POST'])
+def track_scheme_click():
+    """
+    Track when user clicks Apply Now for analytics
+    """
+    try:
+        from database import db_service
+        
+        data = request.get_json()
+        user_id = data.get('userId')
+        scheme_id = data.get('schemeId')
+        scheme_name = data.get('schemeName')
+        
+        if not user_id or not scheme_id:
+            return jsonify({"error": "userId and schemeId required"}), 400
+        
+        # Track click event
+        click_event = {
+            "userId": user_id,
+            "schemeId": scheme_id,
+            "schemeName": scheme_name,
+            "timestamp": datetime.now().isoformat(),
+            "eventType": "scheme_application_click",
+            "source": "website"
+        }
+        
+        # Save to database if connected
+        if db_service.is_connected():
+            try:
+                db = db_service.db
+                db.scheme_clicks.insert_one(click_event)
+            except Exception as e:
+                print(f"Warning: Could not save click event: {e}")
+        
+        return jsonify({
+            "status": "success",
+            "message": "Click tracked successfully"
+        })
+        
+    except Exception as e:
+        print(f"Error tracking click: {str(e)}")
+        return jsonify({"error": str(e)}), 500
+
+
+# ==================== SAVED SCHEMES ENDPOINTS ====================
+
+@app.route('/api/schemes/save', methods=['POST'])
+def save_scheme():
+    """
+    Save scheme to user's profile
+    """
+    try:
+        from database import db_service
+        
+        data = request.get_json()
+        user_id = data.get('userId')
+        scheme_id = data.get('schemeId')
+        scheme_data = data.get('schemeData', {})
+        
+        if not user_id or not scheme_id:
+            return jsonify({"error": "userId and schemeId required"}), 400
+        
+        success = db_service.save_scheme_to_profile(user_id, scheme_id, scheme_data)
+        
+        if not success:
+            return jsonify({
+                "status": "error",
+                "message": "Scheme already saved or database error"
+            }), 400
+        
+        return jsonify({
+            "status": "success",
+            "message": "Scheme saved successfully"
+        })
+        
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+
+
+@app.route('/api/schemes/saved/<user_id>', methods=['GET'])
+def get_saved_schemes(user_id):
+    """
+    Get all saved schemes for a user
+    """
+    try:
+        from database import db_service
+        
+        saved_schemes = db_service.get_saved_schemes(user_id)
+        
+        return jsonify({
+            "status": "success",
+            "schemes": saved_schemes,
+            "count": len(saved_schemes)
+        })
+        
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+
+
+@app.route('/api/schemes/saved/<user_id>/<scheme_id>', methods=['DELETE'])
+def remove_saved_scheme(user_id, scheme_id):
+    """
+    Remove saved scheme from user's profile
+    """
+    try:
+        from database import db_service
+        
+        success = db_service.remove_saved_scheme(user_id, scheme_id)
+        
+        if not success:
+            return jsonify({
+                "status": "error",
+                "message": "Scheme not found or database error"
+            }), 400
+        
+        return jsonify({
+            "status": "success",
+            "message": "Scheme removed successfully"
+        })
+        
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+
+
+@app.route('/api/schemes/recalculate', methods=['POST'])
+def recalculate_eligibility():
+    """
+    Recalculate eligibility score for saved scheme
+    """
+    try:
+        from database import db_service
+        
+        data = request.get_json()
+        user_id = data.get('userId')
+        scheme_id = data.get('schemeId')
+        new_score = data.get('eligibilityScore', 0)
+        
+        if not user_id or not scheme_id:
+            return jsonify({"error": "userId and schemeId required"}), 400
+        
+        success = db_service.update_scheme_eligibility(user_id, scheme_id, new_score)
+        
+        return jsonify({
+            "status": "success" if success else "error",
+            "message": "Eligibility updated" if success else "Update failed"
+        })
+        
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+
+
+# ==================== APPLICATION TRACKING ENDPOINTS ====================
+
+@app.route('/api/applications/track', methods=['POST'])
+def track_application():
+    """
+    Track application status
+    """
+    try:
+        from database import db_service
+        
+        data = request.get_json()
+        user_id = data.get('userId')
+        scheme_id = data.get('schemeId')
+        status = data.get('status')
+        scheme_data = data.get('schemeData')
+        
+        if not user_id or not scheme_id or not status:
+            return jsonify({"error": "userId, schemeId, and status required"}), 400
+        
+        valid_statuses = ['Not Applied', 'Applied', 'Under Review', 'Approved', 'Rejected']
+        if status not in valid_statuses:
+            return jsonify({"error": f"Invalid status. Must be one of: {valid_statuses}"}), 400
+        
+        success = db_service.track_application_status(user_id, scheme_id, status, scheme_data)
+        
+        return jsonify({
+            "status": "success" if success else "error",
+            "message": "Application status tracked successfully" if success else "Tracking failed"
+        })
+        
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+
+
+@app.route('/api/applications/tracking/<user_id>', methods=['GET'])
+def get_tracked_applications(user_id):
+    """
+    Get all tracked applications for a user
+    """
+    try:
+        from database import db_service
+        
+        tracked = db_service.get_application_tracking(user_id)
+        
+        return jsonify({
+            "status": "success",
+            "applications": tracked,
+            "count": len(tracked)
+        })
+        
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+
+
+# ==================== ELIGIBILITY EXPLANATION AI ENDPOINT ====================
+
+@app.route('/api/schemes/explain-eligibility', methods=['POST'])
+def explain_eligibility():
+    """
+    Use Gemini AI to explain scheme eligibility
+    """
+    try:
+        data = request.get_json()
+        user_profile = data.get('userProfile', {})
+        scheme_details = data.get('schemeDetails', {})
+        eligibility_score = data.get('eligibilityScore', 0)
+        
+        model = get_gemini_model()
+        if not model:
+            return jsonify({"error": "AI model not available"}), 503
+        
+        # Create personalized prompt for Gemini
+        prompt = f"""You are an AI Scheme Eligibility Advisor.
+
+Analyze this user's eligibility for the government scheme.
+
+USER PROFILE:
+- Age: {user_profile.get('age', 'N/A')}
+- Gender: {user_profile.get('gender', 'N/A')}
+- Location: {user_profile.get('location', 'N/A')}
+- Capital Available: ₹{user_profile.get('capital', 'N/A')}
+- Business Experience: {user_profile.get('experience', 'N/A')} years
+- Skills: {', '.join(user_profile.get('skills', []))}
+
+SCHEME DETAILS:
+- Name: {scheme_details.get('name', 'N/A')}
+- Loan Range: {scheme_details.get('maxLoan', 'N/A')}
+- Eligible Gender: {', '.join(scheme_details.get('eligibleGender', []))}
+- Location: {scheme_details.get('location', 'N/A')}
+- Category: {scheme_details.get('category', 'N/A')}
+
+CURRENT ELIGIBILITY SCORE: {eligibility_score}%
+
+Provide a personalized analysis in JSON format:
+
+{{
+  "eligibilityExplanation": "Clear explanation of why user qualifies or not (2-3 sentences)",
+  "criteriaMatched": ["Criteria 1 that user meets", "Criteria 2 that user meets"],
+  "criteriaMissing": ["Criteria 1 user doesn't meet", "Criteria 2 user doesn't meet"],
+  "improvementSuggestions": ["Specific actionable step 1", "Specific actionable step 2"],
+  "estimatedApprovalChance": "High/Medium/Low with percentage",
+  "riskFactors": ["Risk 1 to be aware of", "Risk 2 to be aware of"]
+}}
+
+BE SPECIFIC AND PERSONALIZED. Avoid generic responses. Use the actual user data provided."""
+
+        response = model.generate_content(prompt)
+        
+        # Parse JSON from response
+        import json
+        import re
+        
+        response_text = response.text
+        # Extract JSON from response
+        json_match = re.search(r'\{.*\}', response_text, re.DOTALL)
+        
+        if json_match:
+            explanation_data = json.loads(json_match.group())
+        else:
+            # Fallback if JSON parsing fails
+            explanation_data = {
+                "eligibilityExplanation": response_text[:500],
+                "criteriaMatched": [],
+                "criteriaMissing": [],
+                "improvementSuggestions": ["Complete your profile", "Improve business plan"],
+                "estimatedApprovalChance": "Medium (60-70%)",
+                "riskFactors": ["Market competition", "Capital constraints"]
+            }
+        
+        return jsonify({
+            "status": "success",
+            "explanation": explanation_data
+        })
+        
+    except Exception as e:
+        import traceback
+        print(f"Error in explain_eligibility: {str(e)}")
+        print(traceback.format_exc())
+        return jsonify({"error": str(e)}), 500
+
+
+# ==================== REGISTER NEW API V2 ROUTES ====================
+# Import and register the new comprehensive API routes
+try:
+    from routes_v2 import api as api_v2_blueprint
+    app.register_blueprint(api_v2_blueprint)
+    print("[OK] API V2 routes registered successfully")
+except ImportError as e:
+    print(f"[WARNING] Could not register API V2 routes: {e}")
+    print("[WARNING] Continuing with legacy routes only")
+
 if __name__ == '__main__':
+    print("[INFO] Starting SHE-AGENT Backend Server on http://localhost:5000")
+    print("[INFO] Strategist endpoints: /api/strategist/analyze, /api/strategist/recommendations/<user_id>")
+    print("[INFO] Scheme endpoints: /api/schemes/apply, /api/applications/, /api/schemes/list")
     app.run(debug=True, port=5000)

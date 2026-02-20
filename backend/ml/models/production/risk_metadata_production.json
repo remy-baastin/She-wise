@@ -1,0 +1,30 @@
+{
+  "trained": "2026-02-19T11:45:56.424126",
+  "records": 2000,
+  "model_type": "RandomForestClassifier",
+  "hyperparameters": {
+    "max_depth": 10,
+    "min_samples_split": 5,
+    "n_estimators": 50
+  },
+  "metrics": {
+    "accuracy": 0.935,
+    "precision": 0.9159891598915989,
+    "recall": 0.9647954329210275,
+    "f1_score": 0.9397590361445783,
+    "roc_auc": 0.9874563740288491,
+    "cv_accuracy": 0.6539999999999999,
+    "cv_f1": 0.6522329816793345,
+    "feature_importance": {
+      "gender": 0.03363718269703055,
+      "competitionLevel": 0.05014306610632698,
+      "locationType": 0.025940588475537915,
+      "age": 0.12224076230885493,
+      "capital": 0.19239999476324623,
+      "experienceYears": 0.1483906395919687,
+      "digitalLiteracyScore": 0.1447807960006728,
+      "demandScore": 0.19586667994501492,
+      "workHoursPerDay": 0.08660029011134708
+    }
+  }
+}

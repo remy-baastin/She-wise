@@ -1,0 +1,79 @@
+{
+  "landing": {
+    "title": "Turn Your Skills into Income",
+    "subtitle": "An AI agent designed for women who want to earn from home. Share your skills, get a personalized income plan, and start your journey today.",
+    "startJourney": "Start Your Journey",
+    "learnHow": "Learn How It Works"
+  },
+  "nav": {
+    "profile": "Profile",
+    "dashboard": "Dashboard",
+    "schemes": "Schemes",
+    "aiMentor": "AI Mentor"
+  },
+  "cta": {
+    "createProfile": "Create My Profile",
+    "createProfileDesc": "Tell us about yourself and get personalized recommendations",
+    "startPlan": "Start Business Plan",
+    "startPlanDesc": "Get AI-powered business plan with income projections",
+    "exploreSchemes": "Explore Schemes",
+    "exploreSchemesDesc": "Find government schemes matched to your profile",
+    "talkMentor": "Talk to AI Mentor",
+    "talkMentorDesc": "Get personalized guidance from our AI business mentor"
+  },
+  "profile": {
+    "title": "Create Your Profile",
+    "subtitle": "Tell us about yourself to get personalized business recommendations",
+    "basicInfo": "Basic Information",
+    "skillsWorkInfo": "Your Skills & Current Work",
+    "advancedInfo": "Advanced Details",
+    "name": "Full Name",
+    "age": "Age",
+    "gender": "Gender",
+    "location": "Location Type",
+    "education": "Education Level",
+    "experience": "Work Experience (years)",
+    "capital": "Available Capital (₹)",
+    "workHours": "Available Work Hours/Day",
+    "digitalLiteracy": "Digital Literacy Level",
+    "skills": "What skills do you have?",
+    "skillsPlaceholder": "E.g., Tailoring, Cooking, Teaching, Computer skills, Handicrafts, Beauty services, Accounting, etc.",
+    "skillsHint": "List all your skills separated by commas",
+    "currentWork": "What type of work are you currently doing?",
+    "currentWorkPlaceholder": "E.g., Homemaker, Part-time teacher, Running small shop, Working in office, Looking for work, etc.",
+    "currentWorkHint": "Describe your current work situation",
+    "save": "Save Profile",
+    "continue": "Continue to Dashboard",
+    "showAdvanced": "Show Advanced Options",
+    "hideAdvanced": "Hide Advanced Options"
+  },
+  "dashboard": {
+    "welcome": "Hello {name}!",
+    "subtitle": "Here is your personalized business plan and roadmap to success",
+    "riskLevel": "Business Risk Level",
+    "readiness": "Business Readiness",
+    "growth": "Expected Growth",
+    "recommendedModel": "Recommended Business Model",
+    "incomePotential": "Monthly Income Potential",
+    "nextSteps": "Your Next Steps"
+  },
+  "schemes": {
+    "title": "Government Schemes for You",
+    "subtitle": "Hello {name}, here are schemes matched to your profile",
+    "recommended": "Recommended Schemes",
+    "saved": "My Saved Schemes",
+    "tracking": "Application Tracker"
+  },
+  "aiMentor": {
+    "title": "AI Business Mentor",
+    "subtitle": "Powered by Google Gemini",
+    "placeholder": "Ask me anything about your business...",
+    "send": "Send"
+  },
+  "common": {
+    "backHome": "Back to Home",
+    "back": "Back",
+    "loading": "Loading...",
+    "getStarted": "Get Started"
+  }
+}

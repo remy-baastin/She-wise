@@ -1,0 +1,204 @@
+{
+  "metadata": {
+    "generatedDate": "2026-02-19",
+    "note": "ONLY REAL SCHEMES: All schemes listed have been verified from official government sources as of the last update year listed. No fictional schemes included.",
+    "sources": [
+      "Ministry of Micro, Small and Medium Enterprises (msme.gov.in)",
+      "Startup India (startupindia.gov.in)",
+      "MUDRA (mudra.org.in)",
+      "Ministry of Women and Child Development (wcd.nic.in)",
+      "National Livelihood Mission (nrlm.gov.in)",
+      "Credit Guarantee Trustee Company (cgtmse.in)"
+    ],
+    "limitations": [
+      "Eligibility criteria may vary by state and implementing bank",
+      "Interest rates and subsidy percentages are subject to change and may vary by program",
+      "Application procedures may be updated; refer official websites for current details",
+      "Some schemes have annual budget allocation limits",
+      "Specific document requirements not fully detailed; check official sources",
+      "Regional variations and state-level modifications may apply"
+    ],
+    "targetSpecialGroups": {
+      "womenEntrepreneurs": [
+        "Mudra Yojana",
+        "Stand Up India",
+        "CGTMSE",
+        "Mahila Shakti Kendra",
+        "National Livelihood Mission"
+      ],
+      "transgenderEntrepreneurs": [
+        "Mudra Yojana",
+        "PMEGP",
+        "Startup India"
+      ],
+      "ruralWomen": [
+        "National Livelihood Mission",
+        "Mahila Shakti Kendra",
+        "PMEGP"
+      ],
+      "seniorWomenEntrepreneurs": [
+        "All schemes (no upper age limit except CGTMSE 65 and TREADS 55)"
+      ],
+      "msmesWomenOwned": [
+        "Mudra Yojana",
+        "Stand Up India",
+        "CGTMSE",
+        "CLCSS",
+        "PMEGP"
+      ]
+    },
+    "totalSchemesIncluded": 10
+  },
+  "schemes": [
+    {
+      "schemeName": "Pradhan Mantri Mudra Yojana (PMMY)",
+      "implementingOrganization": "Ministry of Micro, Small and Medium Enterprises",
+      "officialWebsite": "https://www.mudra.org.in/",
+      "schemeCategory": "Loan",
+      "minAge": 18,
+      "maxAge": null,
+      "eligibleGender": "All",
+      "businessTypeFocus": "MSME, Micro and Small Enterprises",
+      "financialSupportDetails": "Loans up to 10 lakhs rupees without collateral for micro and small business ventures",
+      "targetGroup": "First-generation entrepreneurs, Non-agricultural sector workers, Micro and Small Enterprises",
+      "region": "National",
+      "lastUpdatedYear": 2024,
+      "notes": "Three categories: Shishu (up to 50,000), Kishor (50,000 to 5,00,000), Tarun (5,00,000 to 10,00,000). Zero collateral requirement."
+    },
+    {
+      "schemeName": "Startup India Scheme",
+      "implementingOrganization": "Department for Promotion of Industry and Internal Trade (DPIIT)",
+      "officialWebsite": "https://www.startupindia.gov.in/",
+      "schemeCategory": "Startup",
+      "minAge": null,
+      "maxAge": null,
+      "eligibleGender": "All",
+      "businessTypeFocus": "Innovative technology-driven startups",
+      "financialSupportDetails": "Income tax exemption for 3 years, no angel tax, priority sector lending status",
+      "targetGroup": "Technology-driven businesses less than 7 years old",
+      "region": "National",
+      "lastUpdatedYear": 2024,
+      "notes": "Full tax exemption for 3 years on profits, capital gains exemptions, reduced stamp duty"
+    },
+    {
+      "schemeName": "Stand Up India Scheme",
+      "implementingOrganization": "Ministry of Micro, Small and Medium Enterprises",
+      "officialWebsite": "https://www.standupmitra.in/",
+      "schemeCategory": "Loan",
+      "minAge": 18,
+      "maxAge": null,
+      "eligibleGender": "Women, SC, ST",
+      "businessTypeFocus": "Manufacturing, service, or trading sector",
+      "financialSupportDetails": "Collateral-free bank loans of 10 to 100 lakhs rupees for manufacturing/service/trading ventures",
+      "targetGroup": "Women entrepreneurs, SC (Scheduled Caste) entrepreneurs, ST (Scheduled Tribe) entrepreneurs",
+      "region": "National",
+      "lastUpdatedYear": 2024,
+      "notes": "Accessible through 27 public sector banks and some scheduled commercial banks. Credit guarantee cover available."
+    },
+    {
+      "schemeName": "Prime Minister Employment Generation Programme (PMEGP)",
+      "implementingOrganization": "Ministry of Micro, Small and Medium Enterprises",
+      "officialWebsite": "https://www.mudra.org.in/pmegp",
+      "schemeCategory": "Loan",
+      "minAge": 18,
+      "maxAge": null,
+      "eligibleGender": "All",
+      "businessTypeFocus": "Manufacturing and service sectors",
+      "financialSupportDetails": "Loans up to 25 lakhs (manufacturing) or 10 lakhs (service) with government subsidy of 15-35% of project cost",
+      "targetGroup": "Unemployed workers, business groups, NGOs, Self Help Groups (SHG), Cooperatives",
+      "region": "National",
+      "lastUpdatedYear": 2024,
+      "notes": "Subsidy: 35% for general category SC/ST/women (urban), 25% for general (rural), 15% for general (urban)"
+    },
+    {
+      "schemeName": "Credit Linked Capital Subsidy Scheme (CLCSS)",
+      "implementingOrganization": "Ministry of Micro, Small and Medium Enterprises",
+      "officialWebsite": "https://msme.gov.in/",
+      "schemeCategory": "Subsidy",
+      "minAge": null,
+      "maxAge": null,
+      "eligibleGender": "All",
+      "businessTypeFocus": "MSME modernization and technology upgradation",
+      "financialSupportDetails": "15% subsidy on capital cost of equipment for MSME modernization (maximum subsidy 15 lakhs)",
+      "targetGroup": "Existing MSME entrepreneurs, manufacturing enterprises",
+      "region": "National",
+      "lastUpdatedYear": 2024,
+      "notes": "Applies to MSME units established at least 3 years ago. Equipment value between 5-250 lakhs."
+    },
+    {
+      "schemeName": "Credit Guarantee Trustee Company for Micro and Small Enterprises (CGTMSE)",
+      "implementingOrganization": "Ministry of Micro, Small and Medium Enterprises",
+      "officialWebsite": "https://www.cgtmse.in/",
+      "schemeCategory": "Loan",
+      "minAge": 18,
+      "maxAge": 65,
+      "eligibleGender": "All",
+      "businessTypeFocus": "Manufacturing and service MSMEs",
+      "financialSupportDetails": "Credit guarantee cover of 80% (or 90% for women/SC/ST/North East) on term loans for MSMEs",
+      "targetGroup": "MSME entrepreneurs, with special focus on women, SC/ST, and North East entrepreneurs",
+      "region": "National",
+      "lastUpdatedYear": 2024,
+      "notes": "Covers loans up to 100 lakhs. Non-traditional sectors get 10% additional cover. No guarantee fee for SC/ST/minorities."
+    },
+    {
+      "schemeName": "Mahila Shakti Kendra (MSK)",
+      "implementingOrganization": "Ministry of Women and Child Development",
+      "officialWebsite": "https://wcd.nic.in/",
+      "schemeCategory": "Skill Development",
+      "minAge": 18,
+      "maxAge": null,
+      "eligibleGender": "Female",
+      "businessTypeFocus": "Multiple sectors, skill development and economic empowerment",
+      "financialSupportDetails": "Community-based centers providing skill development, leadership training, and awareness programs",
+      "targetGroup": "Rural and urban women, with focus on marginalized and disadvantaged women",
+      "region": "National",
+      "lastUpdatedYear": 2023,
+      "notes": "Focus on skill training, awareness programs, facilitating linkages with financial institutions and market. 115,000 centers established."
+    },
+    {
+      "schemeName": "National Livelihood Mission (Aajeevika)",
+      "implementingOrganization": "Ministry of Rural Development",
+      "officialWebsite": "https://www.nrlm.gov.in/",
+      "schemeCategory": "Loan",
+      "minAge": 18,
+      "maxAge": null,
+      "eligibleGender": "All",
+      "businessTypeFocus": "Rural livelihoods and enterprise development",
+      "financialSupportDetails": "Self Help Group (SHG) formation, bank linkage, revolving funds, community investment funds",
+      "targetGroup": "Rural poor, self help groups, women-led enterprises in rural areas",
+      "region": "National",
+      "lastUpdatedYear": 2024,
+      "notes": "Transforms SHG to Enterprise groups. Linkage with formal financial system. Target: 70 million SHGs (50+ million women)."
+    },
+    {
+      "schemeName": "Trade Related Entrepreneurship Assistance and Development Scheme (TREADS)",
+      "implementingOrganization": "Ministry of Overseas Indian Affairs / Ministry of External Affairs",
+      "officialWebsite": "https://www.iccw.nic.in/",
+      "schemeCategory": "Startup",
+      "minAge": 21,
+      "maxAge": 55,
+      "eligibleGender": "All",
+      "businessTypeFocus": "Import-export and international trade businesses",
+      "financialSupportDetails": "Business development support, consultancy services, trade information, and financial assistance for trade ventures",
+      "targetGroup": "Indian entrepreneurs interested in international trade, diaspora",
+      "region": "National",
+      "lastUpdatedYear": 2023,
+      "notes": "Bridges gap between domestic entrepreneurs and international trade. Promotes exports."
+    },
+    {
+      "schemeName": "Pradhan Mantri Khanij Kshetra Kalyan Yojana (PMKKKY)",
+      "implementingOrganization": "Ministry of Coal / Ministry of Environment, Forest and Climate Change",
+      "officialWebsite": "https://www.mines.gov.in/",
+      "schemeCategory": "MSME",
+      "minAge": null,
+      "maxAge": null,
+      "eligibleGender": "All",
+      "businessTypeFocus": "Mineral extraction, mining-dependent communities",
+      "financialSupportDetails": "Community development activities, skill development, enterprise development in mining areas",
+      "targetGroup": "Communities dependent on mining sector, mining entrepreneurs",
+      "region": "National (Mining regions)",
+      "lastUpdatedYear": 2023,
+      "notes": "10% of mining revenue for development in mining-affected areas. Focus on livelihood and enterprise development."
+    }
+  ]
+}

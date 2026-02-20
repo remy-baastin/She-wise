@@ -1,7 +1,8 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Sparkles, Heart, TrendingUp, Users, ArrowRight } from 'lucide-react';
+import { Sparkles, Heart, TrendingUp, Users, ArrowRight, UserCircle, LayoutDashboard, FileText, MessageCircle } from 'lucide-react';
+import Link from 'next/link';
 
 interface HeroProps {
   onStartJourney: () => void;
@@ -165,6 +166,99 @@ export default function Hero({ onStartJourney }: HeroProps) {
             ))}
           </div>
         </div>
+
+        {/* Quick Action CTAs */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="mb-20"
+        >
+          <h2 className="text-3xl font-display font-bold text-center mb-4">
+            What Would You Like to Do?
+          </h2>
+          <p className="text-center text-gray-600 mb-8 max-w-2xl mx-auto">
+            Choose any option below to get started on your entrepreneurship journey
+          </p>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <Link href="/profile">
+              <motion.div
+                whileHover={{ scale: 1.05, y: -5 }}
+                whileTap={{ scale: 0.95 }}
+                className="card hover:shadow-2xl transition-all cursor-pointer bg-gradient-to-br from-purple-50 to-white border-2 border-purple-200 h-full"
+              >
+                <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-2xl flex items-center justify-center text-white mb-4 mx-auto">
+                  <UserCircle className="w-8 h-8" />
+                </div>
+                <h3 className="font-bold text-lg text-gray-900 mb-2 text-center">Create My Profile</h3>
+                <p className="text-sm text-gray-600 text-center mb-4">
+                  Tell us about yourself and get personalized recommendations
+                </p>
+                <div className="flex items-center justify-center text-purple-600 font-medium text-sm">
+                  Get Started <ArrowRight className="w-4 h-4 ml-1" />
+                </div>
+              </motion.div>
+            </Link>
+
+            <Link href="/dashboard">
+              <motion.div
+                whileHover={{ scale: 1.05, y: -5 }}
+                whileTap={{ scale: 0.95 }}
+                className="card hover:shadow-2xl transition-all cursor-pointer bg-gradient-to-br from-pink-50 to-white border-2 border-pink-200 h-full"
+              >
+                <div className="w-16 h-16 bg-gradient-to-br from-pink-500 to-pink-600 rounded-2xl flex items-center justify-center text-white mb-4 mx-auto">
+                  <LayoutDashboard className="w-8 h-8" />
+                </div>
+                <h3 className="font-bold text-lg text-gray-900 mb-2 text-center">Start Business Plan</h3>
+                <p className="text-sm text-gray-600 text-center mb-4">
+                  Get AI-powered business plan with income projections
+                </p>
+                <div className="flex items-center justify-center text-pink-600 font-medium text-sm">
+                  View Dashboard <ArrowRight className="w-4 h-4 ml-1" />
+                </div>
+              </motion.div>
+            </Link>
+
+            <Link href="/schemes">
+              <motion.div
+                whileHover={{ scale: 1.05, y: -5 }}
+                whileTap={{ scale: 0.95 }}
+                className="card hover:shadow-2xl transition-all cursor-pointer bg-gradient-to-br from-blue-50 to-white border-2 border-blue-200 h-full"
+              >
+                <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center text-white mb-4 mx-auto">
+                  <FileText className="w-8 h-8" />
+                </div>
+                <h3 className="font-bold text-lg text-gray-900 mb-2 text-center">Explore Schemes</h3>
+                <p className="text-sm text-gray-600 text-center mb-4">
+                  Find government schemes matched to your profile
+                </p>
+                <div className="flex items-center justify-center text-blue-600 font-medium text-sm">
+                  Browse Schemes <ArrowRight className="w-4 h-4 ml-1" />
+                </div>
+              </motion.div>
+            </Link>
+
+            <Link href="/ai-mentor">
+              <motion.div
+                whileHover={{ scale: 1.05, y: -5 }}
+                whileTap={{ scale: 0.95 }}
+                className="card hover:shadow-2xl transition-all cursor-pointer bg-gradient-to-br from-green-50 to-white border-2 border-green-200 h-full"
+              >
+                <div className="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center text-white mb-4 mx-auto">
+                  <MessageCircle className="w-8 h-8" />
+                </div>
+                <h3 className="font-bold text-lg text-gray-900 mb-2 text-center">Talk to AI Mentor</h3>
+                <p className="text-sm text-gray-600 text-center mb-4">
+                  Get personalized guidance from our AI business mentor
+                </p>
+                <div className="flex items-center justify-center text-green-600 font-medium text-sm">
+                  Start Chat <ArrowRight className="w-4 h-4 ml-1" />
+                </div>
+              </motion.div>
+            </Link>
+          </div>
+        </motion.div>
 
         {/* Skills Showcase */}
         <motion.div

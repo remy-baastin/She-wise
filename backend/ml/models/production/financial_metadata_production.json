@@ -1,0 +1,24 @@
+{
+  "trained": "2026-02-19T11:46:28.954099",
+  "data_records": 2400,
+  "entrepreneurs": 200,
+  "months": 12,
+  "models": {
+    "revenue": {
+      "type": "LinearRegression",
+      "r2_score": 0.21661667803672158,
+      "rmse": 94071.50984267745,
+      "mae": 71077.43698135197,
+      "coefficient": 14329.779370629363,
+      "intercept": 40610.47242424247
+    },
+    "profit": {
+      "type": "LinearRegression",
+      "r2_score": 0.21309463824890362,
+      "rmse": 64817.07324751516,
+      "mae": 49048.52035507478,
+      "coefficient": 9770.955384615383,
+      "intercept": 27694.450833333336
+    }
+  }
+}

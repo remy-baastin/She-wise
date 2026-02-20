@@ -1,0 +1,9602 @@
+[
+  {
+    "userId": 1000,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 93385,
+    "expense": 28269
+  },
+  {
+    "userId": 1000,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 81248,
+    "expense": 22092
+  },
+  {
+    "userId": 1000,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 63083,
+    "expense": 17913
+  },
+  {
+    "userId": 1000,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 67241,
+    "expense": 20419
+  },
+  {
+    "userId": 1000,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 63095,
+    "expense": 19690
+  },
+  {
+    "userId": 1000,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 52516,
+    "expense": 15594
+  },
+  {
+    "userId": 1001,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 27729,
+    "expense": 9684
+  },
+  {
+    "userId": 1001,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 32905,
+    "expense": 9672
+  },
+  {
+    "userId": 1001,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 34031,
+    "expense": 11646
+  },
+  {
+    "userId": 1001,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 44665,
+    "expense": 15170
+  },
+  {
+    "userId": 1001,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 51806,
+    "expense": 16698
+  },
+  {
+    "userId": 1001,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 61924,
+    "expense": 19334
+  },
+  {
+    "userId": 1002,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 94839,
+    "expense": 26903
+  },
+  {
+    "userId": 1002,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 112162,
+    "expense": 30820
+  },
+  {
+    "userId": 1002,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 120087,
+    "expense": 33151
+  },
+  {
+    "userId": 1002,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 132874,
+    "expense": 40944
+  },
+  {
+    "userId": 1002,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 148933,
+    "expense": 43519
+  },
+  {
+    "userId": 1002,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 154511,
+    "expense": 44193
+  },
+  {
+    "userId": 1003,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 92196,
+    "expense": 25620
+  },
+  {
+    "userId": 1003,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 99869,
+    "expense": 30342
+  },
+  {
+    "userId": 1003,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 121765,
+    "expense": 32182
+  },
+  {
+    "userId": 1003,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 117311,
+    "expense": 34609
+  },
+  {
+    "userId": 1003,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 115333,
+    "expense": 34371
+  },
+  {
+    "userId": 1003,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 156049,
+    "expense": 42830
+  },
+  {
+    "userId": 1004,
+    "ageGroup": "18-25",
+    "gender": "Transgender",
+    "month": 1,
+    "revenue": 44136,
+    "expense": 15125
+  },
+  {
+    "userId": 1004,
+    "ageGroup": "18-25",
+    "gender": "Transgender",
+    "month": 2,
+    "revenue": 54590,
+    "expense": 18949
+  },
+  {
+    "userId": 1004,
+    "ageGroup": "18-25",
+    "gender": "Transgender",
+    "month": 3,
+    "revenue": 51957,
+    "expense": 17263
+  },
+  {
+    "userId": 1004,
+    "ageGroup": "18-25",
+    "gender": "Transgender",
+    "month": 4,
+    "revenue": 65545,
+    "expense": 21852
+  },
+  {
+    "userId": 1004,
+    "ageGroup": "18-25",
+    "gender": "Transgender",
+    "month": 5,
+    "revenue": 75981,
+    "expense": 28709
+  },
+  {
+    "userId": 1004,
+    "ageGroup": "18-25",
+    "gender": "Transgender",
+    "month": 6,
+    "revenue": 82741,
+    "expense": 27333
+  },
+  {
+    "userId": 1005,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 19632,
+    "expense": 5855
+  },
+  {
+    "userId": 1005,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 24554,
+    "expense": 8009
+  },
+  {
+    "userId": 1005,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 23902,
+    "expense": 7795
+  },
+  {
+    "userId": 1005,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 26064,
+    "expense": 7925
+  },
+  {
+    "userId": 1005,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 28418,
+    "expense": 9898
+  },
+  {
+    "userId": 1005,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 31339,
+    "expense": 9255
+  },
+  {
+    "userId": 1006,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 93345,
+    "expense": 23539
+  },
+  {
+    "userId": 1006,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 116912,
+    "expense": 34173
+  },
+  {
+    "userId": 1006,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 131859,
+    "expense": 38854
+  },
+  {
+    "userId": 1006,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 122003,
+    "expense": 31471
+  },
+  {
+    "userId": 1006,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 133095,
+    "expense": 39813
+  },
+  {
+    "userId": 1006,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 135486,
+    "expense": 35651
+  },
+  {
+    "userId": 1007,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 79242,
+    "expense": 23389
+  },
+  {
+    "userId": 1007,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 86484,
+    "expense": 30361
+  },
+  {
+    "userId": 1007,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 111719,
+    "expense": 33887
+  },
+  {
+    "userId": 1007,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 107022,
+    "expense": 34708
+  },
+  {
+    "userId": 1007,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 114993,
+    "expense": 38504
+  },
+  {
+    "userId": 1007,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 163459,
+    "expense": 57307
+  },
+  {
+    "userId": 1008,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 140750,
+    "expense": 43125
+  },
+  {
+    "userId": 1008,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 177531,
+    "expense": 57828
+  },
+  {
+    "userId": 1008,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 187263,
+    "expense": 58312
+  },
+  {
+    "userId": 1008,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 206573,
+    "expense": 60720
+  },
+  {
+    "userId": 1008,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 227910,
+    "expense": 66642
+  },
+  {
+    "userId": 1008,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 270955,
+    "expense": 80497
+  },
+  {
+    "userId": 1009,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 11686,
+    "expense": 3418
+  },
+  {
+    "userId": 1009,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 14732,
+    "expense": 4458
+  },
+  {
+    "userId": 1009,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 17667,
+    "expense": 6060
+  },
+  {
+    "userId": 1009,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 15249,
+    "expense": 4624
+  },
+  {
+    "userId": 1009,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 20434,
+    "expense": 6165
+  },
+  {
+    "userId": 1009,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 19227,
+    "expense": 6688
+  },
+  {
+    "userId": 1010,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 122180,
+    "expense": 36148
+  },
+  {
+    "userId": 1010,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 150266,
+    "expense": 44782
+  },
+  {
+    "userId": 1010,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 181870,
+    "expense": 56452
+  },
+  {
+    "userId": 1010,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 215654,
+    "expense": 59500
+  },
+  {
+    "userId": 1010,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 202275,
+    "expense": 58732
+  },
+  {
+    "userId": 1010,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 255573,
+    "expense": 72817
+  },
+  {
+    "userId": 1011,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 72631,
+    "expense": 21268
+  },
+  {
+    "userId": 1011,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 77239,
+    "expense": 26476
+  },
+  {
+    "userId": 1011,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 67327,
+    "expense": 22200
+  },
+  {
+    "userId": 1011,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 83915,
+    "expense": 24246
+  },
+  {
+    "userId": 1011,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 78819,
+    "expense": 26501
+  },
+  {
+    "userId": 1011,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 89523,
+    "expense": 28111
+  },
+  {
+    "userId": 1012,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 19947,
+    "expense": 6747
+  },
+  {
+    "userId": 1012,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 15407,
+    "expense": 5124
+  },
+  {
+    "userId": 1012,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 16396,
+    "expense": 5544
+  },
+  {
+    "userId": 1012,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 14975,
+    "expense": 4779
+  },
+  {
+    "userId": 1012,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 12062,
+    "expense": 3642
+  },
+  {
+    "userId": 1012,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 10744,
+    "expense": 3600
+  },
+  {
+    "userId": 1013,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 9162,
+    "expense": 2987
+  },
+  {
+    "userId": 1013,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 10665,
+    "expense": 3419
+  },
+  {
+    "userId": 1013,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 9598,
+    "expense": 3423
+  },
+  {
+    "userId": 1013,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 12614,
+    "expense": 4181
+  },
+  {
+    "userId": 1013,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 12007,
+    "expense": 4530
+  },
+  {
+    "userId": 1013,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 14159,
+    "expense": 5049
+  },
+  {
+    "userId": 1014,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 104285,
+    "expense": 29650
+  },
+  {
+    "userId": 1014,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 105823,
+    "expense": 32837
+  },
+  {
+    "userId": 1014,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 114536,
+    "expense": 33097
+  },
+  {
+    "userId": 1014,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 146182,
+    "expense": 40105
+  },
+  {
+    "userId": 1014,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 149703,
+    "expense": 49388
+  },
+  {
+    "userId": 1014,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 194267,
+    "expense": 53306
+  },
+  {
+    "userId": 1015,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 53563,
+    "expense": 15966
+  },
+  {
+    "userId": 1015,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 69400,
+    "expense": 23112
+  },
+  {
+    "userId": 1015,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 73781,
+    "expense": 25910
+  },
+  {
+    "userId": 1015,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 84521,
+    "expense": 24384
+  },
+  {
+    "userId": 1015,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 100123,
+    "expense": 30754
+  },
+  {
+    "userId": 1015,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 108534,
+    "expense": 37780
+  },
+  {
+    "userId": 1016,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 11227,
+    "expense": 3702
+  },
+  {
+    "userId": 1016,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 13072,
+    "expense": 4747
+  },
+  {
+    "userId": 1016,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 17326,
+    "expense": 6070
+  },
+  {
+    "userId": 1016,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 16555,
+    "expense": 6267
+  },
+  {
+    "userId": 1016,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 17678,
+    "expense": 6353
+  },
+  {
+    "userId": 1016,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 25637,
+    "expense": 8155
+  },
+  {
+    "userId": 1017,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 47070,
+    "expense": 15246
+  },
+  {
+    "userId": 1017,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 42357,
+    "expense": 14761
+  },
+  {
+    "userId": 1017,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 54808,
+    "expense": 16307
+  },
+  {
+    "userId": 1017,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 48250,
+    "expense": 15036
+  },
+  {
+    "userId": 1017,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 61565,
+    "expense": 19424
+  },
+  {
+    "userId": 1017,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 56530,
+    "expense": 17600
+  },
+  {
+    "userId": 1018,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 1,
+    "revenue": 23333,
+    "expense": 6014
+  },
+  {
+    "userId": 1018,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 2,
+    "revenue": 29890,
+    "expense": 9012
+  },
+  {
+    "userId": 1018,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 3,
+    "revenue": 29289,
+    "expense": 8398
+  },
+  {
+    "userId": 1018,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 4,
+    "revenue": 29522,
+    "expense": 8977
+  },
+  {
+    "userId": 1018,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 5,
+    "revenue": 39933,
+    "expense": 12246
+  },
+  {
+    "userId": 1018,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 6,
+    "revenue": 43009,
+    "expense": 12961
+  },
+  {
+    "userId": 1019,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 28134,
+    "expense": 10310
+  },
+  {
+    "userId": 1019,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 28330,
+    "expense": 9239
+  },
+  {
+    "userId": 1019,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 37200,
+    "expense": 12714
+  },
+  {
+    "userId": 1019,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 34603,
+    "expense": 12040
+  },
+  {
+    "userId": 1019,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 41830,
+    "expense": 15866
+  },
+  {
+    "userId": 1019,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 50256,
+    "expense": 18717
+  },
+  {
+    "userId": 1020,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 118153,
+    "expense": 36172
+  },
+  {
+    "userId": 1020,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 103781,
+    "expense": 29881
+  },
+  {
+    "userId": 1020,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 112492,
+    "expense": 34528
+  },
+  {
+    "userId": 1020,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 122345,
+    "expense": 37266
+  },
+  {
+    "userId": 1020,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 111723,
+    "expense": 34225
+  },
+  {
+    "userId": 1020,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 119085,
+    "expense": 36428
+  },
+  {
+    "userId": 1021,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 65681,
+    "expense": 23053
+  },
+  {
+    "userId": 1021,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 64818,
+    "expense": 22399
+  },
+  {
+    "userId": 1021,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 72714,
+    "expense": 21148
+  },
+  {
+    "userId": 1021,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 86036,
+    "expense": 27641
+  },
+  {
+    "userId": 1021,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 104808,
+    "expense": 34792
+  },
+  {
+    "userId": 1021,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 118895,
+    "expense": 39850
+  },
+  {
+    "userId": 1022,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 101819,
+    "expense": 30136
+  },
+  {
+    "userId": 1022,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 123327,
+    "expense": 39520
+  },
+  {
+    "userId": 1022,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 131171,
+    "expense": 40515
+  },
+  {
+    "userId": 1022,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 150097,
+    "expense": 48553
+  },
+  {
+    "userId": 1022,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 145904,
+    "expense": 48229
+  },
+  {
+    "userId": 1022,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 175770,
+    "expense": 59037
+  },
+  {
+    "userId": 1023,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 61895,
+    "expense": 20123
+  },
+  {
+    "userId": 1023,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 61062,
+    "expense": 19403
+  },
+  {
+    "userId": 1023,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 52923,
+    "expense": 15965
+  },
+  {
+    "userId": 1023,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 49308,
+    "expense": 17044
+  },
+  {
+    "userId": 1023,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 49952,
+    "expense": 14928
+  },
+  {
+    "userId": 1023,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 37069,
+    "expense": 11898
+  },
+  {
+    "userId": 1024,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 69657,
+    "expense": 18909
+  },
+  {
+    "userId": 1024,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 77573,
+    "expense": 23156
+  },
+  {
+    "userId": 1024,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 101829,
+    "expense": 27938
+  },
+  {
+    "userId": 1024,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 98513,
+    "expense": 30320
+  },
+  {
+    "userId": 1024,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 100756,
+    "expense": 31414
+  },
+  {
+    "userId": 1024,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 121490,
+    "expense": 34580
+  },
+  {
+    "userId": 1025,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 46858,
+    "expense": 14608
+  },
+  {
+    "userId": 1025,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 46923,
+    "expense": 14238
+  },
+  {
+    "userId": 1025,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 58944,
+    "expense": 16344
+  },
+  {
+    "userId": 1025,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 51492,
+    "expense": 15338
+  },
+  {
+    "userId": 1025,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 64499,
+    "expense": 19577
+  },
+  {
+    "userId": 1025,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 66711,
+    "expense": 21035
+  },
+  {
+    "userId": 1026,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 74926,
+    "expense": 22341
+  },
+  {
+    "userId": 1026,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 92852,
+    "expense": 29416
+  },
+  {
+    "userId": 1026,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 99093,
+    "expense": 33865
+  },
+  {
+    "userId": 1026,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 94566,
+    "expense": 31941
+  },
+  {
+    "userId": 1026,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 110941,
+    "expense": 33649
+  },
+  {
+    "userId": 1026,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 120376,
+    "expense": 40165
+  },
+  {
+    "userId": 1027,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 77962,
+    "expense": 23215
+  },
+  {
+    "userId": 1027,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 79451,
+    "expense": 24991
+  },
+  {
+    "userId": 1027,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 88740,
+    "expense": 28203
+  },
+  {
+    "userId": 1027,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 87349,
+    "expense": 29812
+  },
+  {
+    "userId": 1027,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 104574,
+    "expense": 35269
+  },
+  {
+    "userId": 1027,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 131910,
+    "expense": 38155
+  },
+  {
+    "userId": 1028,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 88792,
+    "expense": 26619
+  },
+  {
+    "userId": 1028,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 96593,
+    "expense": 26608
+  },
+  {
+    "userId": 1028,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 94119,
+    "expense": 26596
+  },
+  {
+    "userId": 1028,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 93074,
+    "expense": 24604
+  },
+  {
+    "userId": 1028,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 85193,
+    "expense": 23548
+  },
+  {
+    "userId": 1028,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 82309,
+    "expense": 22291
+  },
+  {
+    "userId": 1029,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 66667,
+    "expense": 20136
+  },
+  {
+    "userId": 1029,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 72493,
+    "expense": 22147
+  },
+  {
+    "userId": 1029,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 75140,
+    "expense": 20666
+  },
+  {
+    "userId": 1029,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 77733,
+    "expense": 25030
+  },
+  {
+    "userId": 1029,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 79669,
+    "expense": 22754
+  },
+  {
+    "userId": 1029,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 92607,
+    "expense": 27530
+  },
+  {
+    "userId": 1030,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 43017,
+    "expense": 12614
+  },
+  {
+    "userId": 1030,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 44648,
+    "expense": 14400
+  },
+  {
+    "userId": 1030,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 67352,
+    "expense": 20905
+  },
+  {
+    "userId": 1030,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 68712,
+    "expense": 23224
+  },
+  {
+    "userId": 1030,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 77175,
+    "expense": 25951
+  },
+  {
+    "userId": 1030,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 94045,
+    "expense": 28284
+  },
+  {
+    "userId": 1031,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 13132,
+    "expense": 4372
+  },
+  {
+    "userId": 1031,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 12441,
+    "expense": 4446
+  },
+  {
+    "userId": 1031,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 14396,
+    "expense": 5258
+  },
+  {
+    "userId": 1031,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 13360,
+    "expense": 4361
+  },
+  {
+    "userId": 1031,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 11351,
+    "expense": 4035
+  },
+  {
+    "userId": 1031,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 13254,
+    "expense": 4709
+  },
+  {
+    "userId": 1032,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 124995,
+    "expense": 33198
+  },
+  {
+    "userId": 1032,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 125730,
+    "expense": 33807
+  },
+  {
+    "userId": 1032,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 130767,
+    "expense": 38852
+  },
+  {
+    "userId": 1032,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 140851,
+    "expense": 39958
+  },
+  {
+    "userId": 1032,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 116440,
+    "expense": 32816
+  },
+  {
+    "userId": 1032,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 147787,
+    "expense": 37813
+  },
+  {
+    "userId": 1033,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 130204,
+    "expense": 41629
+  },
+  {
+    "userId": 1033,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 129821,
+    "expense": 38443
+  },
+  {
+    "userId": 1033,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 127766,
+    "expense": 41898
+  },
+  {
+    "userId": 1033,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 108585,
+    "expense": 34583
+  },
+  {
+    "userId": 1033,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 115236,
+    "expense": 34456
+  },
+  {
+    "userId": 1033,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 109144,
+    "expense": 34256
+  },
+  {
+    "userId": 1034,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 22963,
+    "expense": 7451
+  },
+  {
+    "userId": 1034,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 24445,
+    "expense": 7566
+  },
+  {
+    "userId": 1034,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 25311,
+    "expense": 7816
+  },
+  {
+    "userId": 1034,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 27521,
+    "expense": 8551
+  },
+  {
+    "userId": 1034,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 27915,
+    "expense": 8539
+  },
+  {
+    "userId": 1034,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 33737,
+    "expense": 11616
+  },
+  {
+    "userId": 1035,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 64860,
+    "expense": 20462
+  },
+  {
+    "userId": 1035,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 72658,
+    "expense": 22433
+  },
+  {
+    "userId": 1035,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 72376,
+    "expense": 22985
+  },
+  {
+    "userId": 1035,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 67283,
+    "expense": 19061
+  },
+  {
+    "userId": 1035,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 85588,
+    "expense": 24681
+  },
+  {
+    "userId": 1035,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 87554,
+    "expense": 26125
+  },
+  {
+    "userId": 1036,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 95813,
+    "expense": 27194
+  },
+  {
+    "userId": 1036,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 116560,
+    "expense": 33678
+  },
+  {
+    "userId": 1036,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 126020,
+    "expense": 41215
+  },
+  {
+    "userId": 1036,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 133428,
+    "expense": 37559
+  },
+  {
+    "userId": 1036,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 145357,
+    "expense": 41657
+  },
+  {
+    "userId": 1036,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 149687,
+    "expense": 47243
+  },
+  {
+    "userId": 1037,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 1,
+    "revenue": 61977,
+    "expense": 19366
+  },
+  {
+    "userId": 1037,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 2,
+    "revenue": 62643,
+    "expense": 17084
+  },
+  {
+    "userId": 1037,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 3,
+    "revenue": 65441,
+    "expense": 18816
+  },
+  {
+    "userId": 1037,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 4,
+    "revenue": 91655,
+    "expense": 28254
+  },
+  {
+    "userId": 1037,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 5,
+    "revenue": 93169,
+    "expense": 25729
+  },
+  {
+    "userId": 1037,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 6,
+    "revenue": 79159,
+    "expense": 22723
+  },
+  {
+    "userId": 1038,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 14796,
+    "expense": 4323
+  },
+  {
+    "userId": 1038,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 18156,
+    "expense": 5899
+  },
+  {
+    "userId": 1038,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 20904,
+    "expense": 6223
+  },
+  {
+    "userId": 1038,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 23542,
+    "expense": 8210
+  },
+  {
+    "userId": 1038,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 20505,
+    "expense": 6231
+  },
+  {
+    "userId": 1038,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 25917,
+    "expense": 8154
+  },
+  {
+    "userId": 1039,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 127107,
+    "expense": 41869
+  },
+  {
+    "userId": 1039,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 116822,
+    "expense": 35895
+  },
+  {
+    "userId": 1039,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 138595,
+    "expense": 43575
+  },
+  {
+    "userId": 1039,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 164609,
+    "expense": 46496
+  },
+  {
+    "userId": 1039,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 143348,
+    "expense": 44384
+  },
+  {
+    "userId": 1039,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 152288,
+    "expense": 42706
+  },
+  {
+    "userId": 1040,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 29683,
+    "expense": 9948
+  },
+  {
+    "userId": 1040,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 36735,
+    "expense": 13782
+  },
+  {
+    "userId": 1040,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 38975,
+    "expense": 12914
+  },
+  {
+    "userId": 1040,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 47318,
+    "expense": 17526
+  },
+  {
+    "userId": 1040,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 59514,
+    "expense": 22096
+  },
+  {
+    "userId": 1040,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 59985,
+    "expense": 19377
+  },
+  {
+    "userId": 1041,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 42229,
+    "expense": 14186
+  },
+  {
+    "userId": 1041,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 41779,
+    "expense": 12804
+  },
+  {
+    "userId": 1041,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 33167,
+    "expense": 11014
+  },
+  {
+    "userId": 1041,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 36183,
+    "expense": 12603
+  },
+  {
+    "userId": 1041,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 31181,
+    "expense": 9965
+  },
+  {
+    "userId": 1041,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 24889,
+    "expense": 7231
+  },
+  {
+    "userId": 1042,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 45054,
+    "expense": 15457
+  },
+  {
+    "userId": 1042,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 47090,
+    "expense": 13624
+  },
+  {
+    "userId": 1042,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 53092,
+    "expense": 18081
+  },
+  {
+    "userId": 1042,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 53924,
+    "expense": 18163
+  },
+  {
+    "userId": 1042,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 50997,
+    "expense": 16381
+  },
+  {
+    "userId": 1042,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 59511,
+    "expense": 18198
+  },
+  {
+    "userId": 1043,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 72403,
+    "expense": 22340
+  },
+  {
+    "userId": 1043,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 70727,
+    "expense": 21097
+  },
+  {
+    "userId": 1043,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 84199,
+    "expense": 26919
+  },
+  {
+    "userId": 1043,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 97770,
+    "expense": 30663
+  },
+  {
+    "userId": 1043,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 108332,
+    "expense": 31454
+  },
+  {
+    "userId": 1043,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 94916,
+    "expense": 28869
+  },
+  {
+    "userId": 1044,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 38282,
+    "expense": 12204
+  },
+  {
+    "userId": 1044,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 37752,
+    "expense": 13537
+  },
+  {
+    "userId": 1044,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 36385,
+    "expense": 12587
+  },
+  {
+    "userId": 1044,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 30545,
+    "expense": 10192
+  },
+  {
+    "userId": 1044,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 30430,
+    "expense": 10199
+  },
+  {
+    "userId": 1044,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 36966,
+    "expense": 12898
+  },
+  {
+    "userId": 1045,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 17664,
+    "expense": 6068
+  },
+  {
+    "userId": 1045,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 21624,
+    "expense": 8085
+  },
+  {
+    "userId": 1045,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 23748,
+    "expense": 9055
+  },
+  {
+    "userId": 1045,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 31972,
+    "expense": 10415
+  },
+  {
+    "userId": 1045,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 39421,
+    "expense": 13223
+  },
+  {
+    "userId": 1045,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 42216,
+    "expense": 14526
+  },
+  {
+    "userId": 1046,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 78713,
+    "expense": 25229
+  },
+  {
+    "userId": 1046,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 86272,
+    "expense": 29617
+  },
+  {
+    "userId": 1046,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 80105,
+    "expense": 27120
+  },
+  {
+    "userId": 1046,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 92764,
+    "expense": 32262
+  },
+  {
+    "userId": 1046,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 105775,
+    "expense": 36018
+  },
+  {
+    "userId": 1046,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 109368,
+    "expense": 33587
+  },
+  {
+    "userId": 1047,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 1,
+    "revenue": 142682,
+    "expense": 41370
+  },
+  {
+    "userId": 1047,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 2,
+    "revenue": 171761,
+    "expense": 50263
+  },
+  {
+    "userId": 1047,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 3,
+    "revenue": 199769,
+    "expense": 64360
+  },
+  {
+    "userId": 1047,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 4,
+    "revenue": 224680,
+    "expense": 63883
+  },
+  {
+    "userId": 1047,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 5,
+    "revenue": 210414,
+    "expense": 67618
+  },
+  {
+    "userId": 1047,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 6,
+    "revenue": 235699,
+    "expense": 68138
+  },
+  {
+    "userId": 1048,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 1,
+    "revenue": 65738,
+    "expense": 23059
+  },
+  {
+    "userId": 1048,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 2,
+    "revenue": 65694,
+    "expense": 19075
+  },
+  {
+    "userId": 1048,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 3,
+    "revenue": 72218,
+    "expense": 23526
+  },
+  {
+    "userId": 1048,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 4,
+    "revenue": 87952,
+    "expense": 30251
+  },
+  {
+    "userId": 1048,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 5,
+    "revenue": 85297,
+    "expense": 27437
+  },
+  {
+    "userId": 1048,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 6,
+    "revenue": 94049,
+    "expense": 31434
+  },
+  {
+    "userId": 1049,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 28100,
+    "expense": 9213
+  },
+  {
+    "userId": 1049,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 31506,
+    "expense": 9235
+  },
+  {
+    "userId": 1049,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 33154,
+    "expense": 10979
+  },
+  {
+    "userId": 1049,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 37961,
+    "expense": 13250
+  },
+  {
+    "userId": 1049,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 41946,
+    "expense": 14463
+  },
+  {
+    "userId": 1049,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 43292,
+    "expense": 13967
+  },
+  {
+    "userId": 1050,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 88544,
+    "expense": 24430
+  },
+  {
+    "userId": 1050,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 105216,
+    "expense": 33917
+  },
+  {
+    "userId": 1050,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 111364,
+    "expense": 34705
+  },
+  {
+    "userId": 1050,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 142204,
+    "expense": 38787
+  },
+  {
+    "userId": 1050,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 154671,
+    "expense": 44483
+  },
+  {
+    "userId": 1050,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 153098,
+    "expense": 42673
+  },
+  {
+    "userId": 1051,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 64433,
+    "expense": 18328
+  },
+  {
+    "userId": 1051,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 67783,
+    "expense": 18883
+  },
+  {
+    "userId": 1051,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 57802,
+    "expense": 16487
+  },
+  {
+    "userId": 1051,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 52547,
+    "expense": 14217
+  },
+  {
+    "userId": 1051,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 60015,
+    "expense": 19449
+  },
+  {
+    "userId": 1051,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 56162,
+    "expense": 15696
+  },
+  {
+    "userId": 1052,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 91981,
+    "expense": 29180
+  },
+  {
+    "userId": 1052,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 89291,
+    "expense": 31427
+  },
+  {
+    "userId": 1052,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 114537,
+    "expense": 33768
+  },
+  {
+    "userId": 1052,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 108956,
+    "expense": 33882
+  },
+  {
+    "userId": 1052,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 115704,
+    "expense": 38501
+  },
+  {
+    "userId": 1052,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 115176,
+    "expense": 39289
+  },
+  {
+    "userId": 1053,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 112193,
+    "expense": 37662
+  },
+  {
+    "userId": 1053,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 123539,
+    "expense": 42718
+  },
+  {
+    "userId": 1053,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 136753,
+    "expense": 41399
+  },
+  {
+    "userId": 1053,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 154893,
+    "expense": 46780
+  },
+  {
+    "userId": 1053,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 144861,
+    "expense": 44043
+  },
+  {
+    "userId": 1053,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 193358,
+    "expense": 65184
+  },
+  {
+    "userId": 1054,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 38150,
+    "expense": 11309
+  },
+  {
+    "userId": 1054,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 46128,
+    "expense": 14481
+  },
+  {
+    "userId": 1054,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 43987,
+    "expense": 12655
+  },
+  {
+    "userId": 1054,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 59979,
+    "expense": 16826
+  },
+  {
+    "userId": 1054,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 55297,
+    "expense": 16719
+  },
+  {
+    "userId": 1054,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 78982,
+    "expense": 23840
+  },
+  {
+    "userId": 1055,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 61207,
+    "expense": 16436
+  },
+  {
+    "userId": 1055,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 65251,
+    "expense": 19382
+  },
+  {
+    "userId": 1055,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 63635,
+    "expense": 16304
+  },
+  {
+    "userId": 1055,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 75642,
+    "expense": 20017
+  },
+  {
+    "userId": 1055,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 80956,
+    "expense": 23458
+  },
+  {
+    "userId": 1055,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 81526,
+    "expense": 24405
+  },
+  {
+    "userId": 1056,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 116828,
+    "expense": 36260
+  },
+  {
+    "userId": 1056,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 130907,
+    "expense": 39936
+  },
+  {
+    "userId": 1056,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 143470,
+    "expense": 46831
+  },
+  {
+    "userId": 1056,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 121331,
+    "expense": 34461
+  },
+  {
+    "userId": 1056,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 123904,
+    "expense": 40027
+  },
+  {
+    "userId": 1056,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 154656,
+    "expense": 50250
+  },
+  {
+    "userId": 1057,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 68902,
+    "expense": 20460
+  },
+  {
+    "userId": 1057,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 91075,
+    "expense": 28003
+  },
+  {
+    "userId": 1057,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 90855,
+    "expense": 26731
+  },
+  {
+    "userId": 1057,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 115220,
+    "expense": 34183
+  },
+  {
+    "userId": 1057,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 115397,
+    "expense": 38186
+  },
+  {
+    "userId": 1057,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 142343,
+    "expense": 49612
+  },
+  {
+    "userId": 1058,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 33281,
+    "expense": 10896
+  },
+  {
+    "userId": 1058,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 38756,
+    "expense": 11855
+  },
+  {
+    "userId": 1058,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 40978,
+    "expense": 12371
+  },
+  {
+    "userId": 1058,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 43153,
+    "expense": 13080
+  },
+  {
+    "userId": 1058,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 47626,
+    "expense": 16706
+  },
+  {
+    "userId": 1058,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 53991,
+    "expense": 18665
+  },
+  {
+    "userId": 1059,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 86133,
+    "expense": 26681
+  },
+  {
+    "userId": 1059,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 88104,
+    "expense": 26944
+  },
+  {
+    "userId": 1059,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 70049,
+    "expense": 22220
+  },
+  {
+    "userId": 1059,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 73074,
+    "expense": 20282
+  },
+  {
+    "userId": 1059,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 78102,
+    "expense": 21409
+  },
+  {
+    "userId": 1059,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 80053,
+    "expense": 22609
+  },
+  {
+    "userId": 1060,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 54591,
+    "expense": 16691
+  },
+  {
+    "userId": 1060,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 68317,
+    "expense": 23993
+  },
+  {
+    "userId": 1060,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 67873,
+    "expense": 23016
+  },
+  {
+    "userId": 1060,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 66571,
+    "expense": 22864
+  },
+  {
+    "userId": 1060,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 75396,
+    "expense": 23442
+  },
+  {
+    "userId": 1060,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 103531,
+    "expense": 33718
+  },
+  {
+    "userId": 1061,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 14287,
+    "expense": 4976
+  },
+  {
+    "userId": 1061,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 16462,
+    "expense": 5777
+  },
+  {
+    "userId": 1061,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 15316,
+    "expense": 5365
+  },
+  {
+    "userId": 1061,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 22462,
+    "expense": 7143
+  },
+  {
+    "userId": 1061,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 24549,
+    "expense": 9222
+  },
+  {
+    "userId": 1061,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 26004,
+    "expense": 9025
+  },
+  {
+    "userId": 1062,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 64221,
+    "expense": 21423
+  },
+  {
+    "userId": 1062,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 76507,
+    "expense": 26437
+  },
+  {
+    "userId": 1062,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 78778,
+    "expense": 23436
+  },
+  {
+    "userId": 1062,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 79008,
+    "expense": 25911
+  },
+  {
+    "userId": 1062,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 97592,
+    "expense": 32554
+  },
+  {
+    "userId": 1062,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 98115,
+    "expense": 32008
+  },
+  {
+    "userId": 1063,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 73413,
+    "expense": 24201
+  },
+  {
+    "userId": 1063,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 77263,
+    "expense": 25816
+  },
+  {
+    "userId": 1063,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 70413,
+    "expense": 22313
+  },
+  {
+    "userId": 1063,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 76166,
+    "expense": 23588
+  },
+  {
+    "userId": 1063,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 88054,
+    "expense": 27704
+  },
+  {
+    "userId": 1063,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 84488,
+    "expense": 26640
+  },
+  {
+    "userId": 1064,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 48266,
+    "expense": 13279
+  },
+  {
+    "userId": 1064,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 59173,
+    "expense": 18620
+  },
+  {
+    "userId": 1064,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 63798,
+    "expense": 17723
+  },
+  {
+    "userId": 1064,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 63223,
+    "expense": 20699
+  },
+  {
+    "userId": 1064,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 81463,
+    "expense": 25269
+  },
+  {
+    "userId": 1064,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 85477,
+    "expense": 27559
+  },
+  {
+    "userId": 1065,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 108067,
+    "expense": 27859
+  },
+  {
+    "userId": 1065,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 118620,
+    "expense": 30920
+  },
+  {
+    "userId": 1065,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 121680,
+    "expense": 36437
+  },
+  {
+    "userId": 1065,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 120759,
+    "expense": 34193
+  },
+  {
+    "userId": 1065,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 115594,
+    "expense": 30933
+  },
+  {
+    "userId": 1065,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 123987,
+    "expense": 34224
+  },
+  {
+    "userId": 1066,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 23152,
+    "expense": 6291
+  },
+  {
+    "userId": 1066,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 22282,
+    "expense": 7035
+  },
+  {
+    "userId": 1066,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 29427,
+    "expense": 8565
+  },
+  {
+    "userId": 1066,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 25815,
+    "expense": 7192
+  },
+  {
+    "userId": 1066,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 32659,
+    "expense": 8954
+  },
+  {
+    "userId": 1066,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 36539,
+    "expense": 11996
+  },
+  {
+    "userId": 1067,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 28497,
+    "expense": 10416
+  },
+  {
+    "userId": 1067,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 35951,
+    "expense": 12753
+  },
+  {
+    "userId": 1067,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 32530,
+    "expense": 10366
+  },
+  {
+    "userId": 1067,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 37318,
+    "expense": 13369
+  },
+  {
+    "userId": 1067,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 48989,
+    "expense": 16364
+  },
+  {
+    "userId": 1067,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 54649,
+    "expense": 19072
+  },
+  {
+    "userId": 1068,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 72136,
+    "expense": 23907
+  },
+  {
+    "userId": 1068,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 82835,
+    "expense": 27393
+  },
+  {
+    "userId": 1068,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 77427,
+    "expense": 24257
+  },
+  {
+    "userId": 1068,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 99523,
+    "expense": 28711
+  },
+  {
+    "userId": 1068,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 97972,
+    "expense": 29540
+  },
+  {
+    "userId": 1068,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 100079,
+    "expense": 30459
+  },
+  {
+    "userId": 1069,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 70505,
+    "expense": 22563
+  },
+  {
+    "userId": 1069,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 79106,
+    "expense": 26864
+  },
+  {
+    "userId": 1069,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 67840,
+    "expense": 23279
+  },
+  {
+    "userId": 1069,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 72671,
+    "expense": 21016
+  },
+  {
+    "userId": 1069,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 102690,
+    "expense": 35240
+  },
+  {
+    "userId": 1069,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 100917,
+    "expense": 32767
+  },
+  {
+    "userId": 1070,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 40743,
+    "expense": 13317
+  },
+  {
+    "userId": 1070,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 48149,
+    "expense": 14992
+  },
+  {
+    "userId": 1070,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 50373,
+    "expense": 14920
+  },
+  {
+    "userId": 1070,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 49968,
+    "expense": 14797
+  },
+  {
+    "userId": 1070,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 59283,
+    "expense": 16286
+  },
+  {
+    "userId": 1070,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 73221,
+    "expense": 23046
+  },
+  {
+    "userId": 1071,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 22447,
+    "expense": 6966
+  },
+  {
+    "userId": 1071,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 20110,
+    "expense": 6845
+  },
+  {
+    "userId": 1071,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 19385,
+    "expense": 5876
+  },
+  {
+    "userId": 1071,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 14895,
+    "expense": 4478
+  },
+  {
+    "userId": 1071,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 16158,
+    "expense": 5439
+  },
+  {
+    "userId": 1071,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 15436,
+    "expense": 4620
+  },
+  {
+    "userId": 1072,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 138368,
+    "expense": 45549
+  },
+  {
+    "userId": 1072,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 137912,
+    "expense": 45270
+  },
+  {
+    "userId": 1072,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 151044,
+    "expense": 44767
+  },
+  {
+    "userId": 1072,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 173841,
+    "expense": 53522
+  },
+  {
+    "userId": 1072,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 209741,
+    "expense": 64073
+  },
+  {
+    "userId": 1072,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 202041,
+    "expense": 55450
+  },
+  {
+    "userId": 1073,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 64548,
+    "expense": 21130
+  },
+  {
+    "userId": 1073,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 56650,
+    "expense": 17993
+  },
+  {
+    "userId": 1073,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 55679,
+    "expense": 18857
+  },
+  {
+    "userId": 1073,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 59401,
+    "expense": 18817
+  },
+  {
+    "userId": 1073,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 56239,
+    "expense": 18543
+  },
+  {
+    "userId": 1073,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 47199,
+    "expense": 15030
+  },
+  {
+    "userId": 1074,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 26976,
+    "expense": 7914
+  },
+  {
+    "userId": 1074,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 27717,
+    "expense": 8052
+  },
+  {
+    "userId": 1074,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 31783,
+    "expense": 11169
+  },
+  {
+    "userId": 1074,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 33955,
+    "expense": 11104
+  },
+  {
+    "userId": 1074,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 36434,
+    "expense": 12633
+  },
+  {
+    "userId": 1074,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 41355,
+    "expense": 13960
+  },
+  {
+    "userId": 1075,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 96073,
+    "expense": 30111
+  },
+  {
+    "userId": 1075,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 102632,
+    "expense": 33292
+  },
+  {
+    "userId": 1075,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 104021,
+    "expense": 30166
+  },
+  {
+    "userId": 1075,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 91483,
+    "expense": 25476
+  },
+  {
+    "userId": 1075,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 81347,
+    "expense": 26687
+  },
+  {
+    "userId": 1075,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 86130,
+    "expense": 25280
+  },
+  {
+    "userId": 1076,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 1,
+    "revenue": 91207,
+    "expense": 25325
+  },
+  {
+    "userId": 1076,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 2,
+    "revenue": 111097,
+    "expense": 36309
+  },
+  {
+    "userId": 1076,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 3,
+    "revenue": 131070,
+    "expense": 42564
+  },
+  {
+    "userId": 1076,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 4,
+    "revenue": 109072,
+    "expense": 33837
+  },
+  {
+    "userId": 1076,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 5,
+    "revenue": 135639,
+    "expense": 36771
+  },
+  {
+    "userId": 1076,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 6,
+    "revenue": 138903,
+    "expense": 45431
+  },
+  {
+    "userId": 1077,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 38799,
+    "expense": 11425
+  },
+  {
+    "userId": 1077,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 34456,
+    "expense": 11764
+  },
+  {
+    "userId": 1077,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 32200,
+    "expense": 9351
+  },
+  {
+    "userId": 1077,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 24885,
+    "expense": 8387
+  },
+  {
+    "userId": 1077,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 21087,
+    "expense": 6581
+  },
+  {
+    "userId": 1077,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 19309,
+    "expense": 6588
+  },
+  {
+    "userId": 1078,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 62241,
+    "expense": 20426
+  },
+  {
+    "userId": 1078,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 56057,
+    "expense": 17666
+  },
+  {
+    "userId": 1078,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 54705,
+    "expense": 15538
+  },
+  {
+    "userId": 1078,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 43175,
+    "expense": 14158
+  },
+  {
+    "userId": 1078,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 47234,
+    "expense": 15315
+  },
+  {
+    "userId": 1078,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 36726,
+    "expense": 11410
+  },
+  {
+    "userId": 1079,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 86695,
+    "expense": 24250
+  },
+  {
+    "userId": 1079,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 89305,
+    "expense": 27352
+  },
+  {
+    "userId": 1079,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 120530,
+    "expense": 32920
+  },
+  {
+    "userId": 1079,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 119028,
+    "expense": 34788
+  },
+  {
+    "userId": 1079,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 149461,
+    "expense": 46734
+  },
+  {
+    "userId": 1079,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 146744,
+    "expense": 40718
+  },
+  {
+    "userId": 1080,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 39059,
+    "expense": 12910
+  },
+  {
+    "userId": 1080,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 31734,
+    "expense": 10773
+  },
+  {
+    "userId": 1080,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 25837,
+    "expense": 8235
+  },
+  {
+    "userId": 1080,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 28172,
+    "expense": 9339
+  },
+  {
+    "userId": 1080,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 30231,
+    "expense": 10316
+  },
+  {
+    "userId": 1080,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 21130,
+    "expense": 8032
+  },
+  {
+    "userId": 1081,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 43014,
+    "expense": 12516
+  },
+  {
+    "userId": 1081,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 36283,
+    "expense": 10577
+  },
+  {
+    "userId": 1081,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 41653,
+    "expense": 10508
+  },
+  {
+    "userId": 1081,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 38430,
+    "expense": 10235
+  },
+  {
+    "userId": 1081,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 50320,
+    "expense": 14227
+  },
+  {
+    "userId": 1081,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 50778,
+    "expense": 14297
+  },
+  {
+    "userId": 1082,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 25767,
+    "expense": 9240
+  },
+  {
+    "userId": 1082,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 23609,
+    "expense": 8819
+  },
+  {
+    "userId": 1082,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 29849,
+    "expense": 10522
+  },
+  {
+    "userId": 1082,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 34089,
+    "expense": 12110
+  },
+  {
+    "userId": 1082,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 38384,
+    "expense": 12873
+  },
+  {
+    "userId": 1082,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 33654,
+    "expense": 11432
+  },
+  {
+    "userId": 1083,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 42536,
+    "expense": 12873
+  },
+  {
+    "userId": 1083,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 44183,
+    "expense": 13275
+  },
+  {
+    "userId": 1083,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 37850,
+    "expense": 12202
+  },
+  {
+    "userId": 1083,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 41464,
+    "expense": 12157
+  },
+  {
+    "userId": 1083,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 50221,
+    "expense": 15811
+  },
+  {
+    "userId": 1083,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 54297,
+    "expense": 14880
+  },
+  {
+    "userId": 1084,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 22401,
+    "expense": 6515
+  },
+  {
+    "userId": 1084,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 26877,
+    "expense": 9140
+  },
+  {
+    "userId": 1084,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 26894,
+    "expense": 9086
+  },
+  {
+    "userId": 1084,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 33139,
+    "expense": 11018
+  },
+  {
+    "userId": 1084,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 39136,
+    "expense": 13303
+  },
+  {
+    "userId": 1084,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 36770,
+    "expense": 12416
+  },
+  {
+    "userId": 1085,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 14870,
+    "expense": 4577
+  },
+  {
+    "userId": 1085,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 17173,
+    "expense": 5842
+  },
+  {
+    "userId": 1085,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 19776,
+    "expense": 5741
+  },
+  {
+    "userId": 1085,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 23423,
+    "expense": 7174
+  },
+  {
+    "userId": 1085,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 27990,
+    "expense": 8147
+  },
+  {
+    "userId": 1085,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 29740,
+    "expense": 9085
+  },
+  {
+    "userId": 1086,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 115786,
+    "expense": 38027
+  },
+  {
+    "userId": 1086,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 131942,
+    "expense": 39563
+  },
+  {
+    "userId": 1086,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 164100,
+    "expense": 49419
+  },
+  {
+    "userId": 1086,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 174916,
+    "expense": 54858
+  },
+  {
+    "userId": 1086,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 154458,
+    "expense": 47287
+  },
+  {
+    "userId": 1086,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 213670,
+    "expense": 64684
+  },
+  {
+    "userId": 1087,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 102937,
+    "expense": 30743
+  },
+  {
+    "userId": 1087,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 103618,
+    "expense": 32807
+  },
+  {
+    "userId": 1087,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 122771,
+    "expense": 42521
+  },
+  {
+    "userId": 1087,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 129695,
+    "expense": 40962
+  },
+  {
+    "userId": 1087,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 142467,
+    "expense": 48247
+  },
+  {
+    "userId": 1087,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 129342,
+    "expense": 42806
+  },
+  {
+    "userId": 1088,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 104342,
+    "expense": 32976
+  },
+  {
+    "userId": 1088,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 85120,
+    "expense": 25800
+  },
+  {
+    "userId": 1088,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 96833,
+    "expense": 30132
+  },
+  {
+    "userId": 1088,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 101923,
+    "expense": 29565
+  },
+  {
+    "userId": 1088,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 77891,
+    "expense": 24675
+  },
+  {
+    "userId": 1088,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 80881,
+    "expense": 25591
+  },
+  {
+    "userId": 1089,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 26866,
+    "expense": 8676
+  },
+  {
+    "userId": 1089,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 34767,
+    "expense": 12166
+  },
+  {
+    "userId": 1089,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 35068,
+    "expense": 12425
+  },
+  {
+    "userId": 1089,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 37677,
+    "expense": 12554
+  },
+  {
+    "userId": 1089,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 44628,
+    "expense": 17170
+  },
+  {
+    "userId": 1089,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 47444,
+    "expense": 17988
+  },
+  {
+    "userId": 1090,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 19381,
+    "expense": 5690
+  },
+  {
+    "userId": 1090,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 22893,
+    "expense": 7832
+  },
+  {
+    "userId": 1090,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 22621,
+    "expense": 7017
+  },
+  {
+    "userId": 1090,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 22907,
+    "expense": 7392
+  },
+  {
+    "userId": 1090,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 32431,
+    "expense": 11107
+  },
+  {
+    "userId": 1090,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 34006,
+    "expense": 11812
+  },
+  {
+    "userId": 1091,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 161366,
+    "expense": 45861
+  },
+  {
+    "userId": 1091,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 157830,
+    "expense": 46031
+  },
+  {
+    "userId": 1091,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 172155,
+    "expense": 51309
+  },
+  {
+    "userId": 1091,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 205592,
+    "expense": 57110
+  },
+  {
+    "userId": 1091,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 213429,
+    "expense": 58467
+  },
+  {
+    "userId": 1091,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 197710,
+    "expense": 61886
+  },
+  {
+    "userId": 1092,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 66383,
+    "expense": 21030
+  },
+  {
+    "userId": 1092,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 65614,
+    "expense": 20343
+  },
+  {
+    "userId": 1092,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 67770,
+    "expense": 22902
+  },
+  {
+    "userId": 1092,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 62012,
+    "expense": 18581
+  },
+  {
+    "userId": 1092,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 66334,
+    "expense": 20941
+  },
+  {
+    "userId": 1092,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 63913,
+    "expense": 18633
+  },
+  {
+    "userId": 1093,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 14489,
+    "expense": 5525
+  },
+  {
+    "userId": 1093,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 17488,
+    "expense": 5856
+  },
+  {
+    "userId": 1093,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 16732,
+    "expense": 5500
+  },
+  {
+    "userId": 1093,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 23981,
+    "expense": 8014
+  },
+  {
+    "userId": 1093,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 24102,
+    "expense": 8628
+  },
+  {
+    "userId": 1093,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 22464,
+    "expense": 8084
+  },
+  {
+    "userId": 1094,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 61767,
+    "expense": 19799
+  },
+  {
+    "userId": 1094,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 66886,
+    "expense": 21371
+  },
+  {
+    "userId": 1094,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 61763,
+    "expense": 16844
+  },
+  {
+    "userId": 1094,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 82203,
+    "expense": 25039
+  },
+  {
+    "userId": 1094,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 90354,
+    "expense": 28553
+  },
+  {
+    "userId": 1094,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 92372,
+    "expense": 28482
+  },
+  {
+    "userId": 1095,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 44295,
+    "expense": 15045
+  },
+  {
+    "userId": 1095,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 51973,
+    "expense": 16476
+  },
+  {
+    "userId": 1095,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 63000,
+    "expense": 18781
+  },
+  {
+    "userId": 1095,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 64796,
+    "expense": 20587
+  },
+  {
+    "userId": 1095,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 70567,
+    "expense": 20972
+  },
+  {
+    "userId": 1095,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 91601,
+    "expense": 28253
+  },
+  {
+    "userId": 1096,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 63411,
+    "expense": 19557
+  },
+  {
+    "userId": 1096,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 62866,
+    "expense": 19181
+  },
+  {
+    "userId": 1096,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 59876,
+    "expense": 17615
+  },
+  {
+    "userId": 1096,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 61912,
+    "expense": 19352
+  },
+  {
+    "userId": 1096,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 69724,
+    "expense": 21188
+  },
+  {
+    "userId": 1096,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 76273,
+    "expense": 22746
+  },
+  {
+    "userId": 1097,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 58574,
+    "expense": 18619
+  },
+  {
+    "userId": 1097,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 61516,
+    "expense": 19674
+  },
+  {
+    "userId": 1097,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 52476,
+    "expense": 16433
+  },
+  {
+    "userId": 1097,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 63987,
+    "expense": 19414
+  },
+  {
+    "userId": 1097,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 71972,
+    "expense": 20952
+  },
+  {
+    "userId": 1097,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 71076,
+    "expense": 23187
+  },
+  {
+    "userId": 1098,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 56262,
+    "expense": 16958
+  },
+  {
+    "userId": 1098,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 65521,
+    "expense": 19314
+  },
+  {
+    "userId": 1098,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 62845,
+    "expense": 17246
+  },
+  {
+    "userId": 1098,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 71377,
+    "expense": 18765
+  },
+  {
+    "userId": 1098,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 75818,
+    "expense": 19418
+  },
+  {
+    "userId": 1098,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 79771,
+    "expense": 23517
+  },
+  {
+    "userId": 1099,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 1,
+    "revenue": 95408,
+    "expense": 33502
+  },
+  {
+    "userId": 1099,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 2,
+    "revenue": 91591,
+    "expense": 28521
+  },
+  {
+    "userId": 1099,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 3,
+    "revenue": 73001,
+    "expense": 23839
+  },
+  {
+    "userId": 1099,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 4,
+    "revenue": 71988,
+    "expense": 20918
+  },
+  {
+    "userId": 1099,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 5,
+    "revenue": 58023,
+    "expense": 19360
+  },
+  {
+    "userId": 1099,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 6,
+    "revenue": 66699,
+    "expense": 21426
+  },
+  {
+    "userId": 1100,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 12726,
+    "expense": 4891
+  },
+  {
+    "userId": 1100,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 16890,
+    "expense": 5674
+  },
+  {
+    "userId": 1100,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 16678,
+    "expense": 6220
+  },
+  {
+    "userId": 1100,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 19710,
+    "expense": 7186
+  },
+  {
+    "userId": 1100,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 20420,
+    "expense": 7598
+  },
+  {
+    "userId": 1100,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 23225,
+    "expense": 8411
+  },
+  {
+    "userId": 1101,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 14121,
+    "expense": 4945
+  },
+  {
+    "userId": 1101,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 14524,
+    "expense": 4394
+  },
+  {
+    "userId": 1101,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 12916,
+    "expense": 4117
+  },
+  {
+    "userId": 1101,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 15812,
+    "expense": 5283
+  },
+  {
+    "userId": 1101,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 17871,
+    "expense": 5581
+  },
+  {
+    "userId": 1101,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 19042,
+    "expense": 5779
+  },
+  {
+    "userId": 1102,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 58213,
+    "expense": 18129
+  },
+  {
+    "userId": 1102,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 66511,
+    "expense": 21050
+  },
+  {
+    "userId": 1102,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 80922,
+    "expense": 26086
+  },
+  {
+    "userId": 1102,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 80889,
+    "expense": 22142
+  },
+  {
+    "userId": 1102,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 70799,
+    "expense": 19996
+  },
+  {
+    "userId": 1102,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 79116,
+    "expense": 24504
+  },
+  {
+    "userId": 1103,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 61236,
+    "expense": 19017
+  },
+  {
+    "userId": 1103,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 72570,
+    "expense": 22558
+  },
+  {
+    "userId": 1103,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 77175,
+    "expense": 22061
+  },
+  {
+    "userId": 1103,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 76181,
+    "expense": 24944
+  },
+  {
+    "userId": 1103,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 77343,
+    "expense": 22267
+  },
+  {
+    "userId": 1103,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 101515,
+    "expense": 33391
+  },
+  {
+    "userId": 1104,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 161819,
+    "expense": 51413
+  },
+  {
+    "userId": 1104,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 143092,
+    "expense": 39681
+  },
+  {
+    "userId": 1104,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 173331,
+    "expense": 50748
+  },
+  {
+    "userId": 1104,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 201916,
+    "expense": 64432
+  },
+  {
+    "userId": 1104,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 215043,
+    "expense": 68443
+  },
+  {
+    "userId": 1104,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 190141,
+    "expense": 54619
+  },
+  {
+    "userId": 1105,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 119728,
+    "expense": 38274
+  },
+  {
+    "userId": 1105,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 133673,
+    "expense": 40599
+  },
+  {
+    "userId": 1105,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 146518,
+    "expense": 40520
+  },
+  {
+    "userId": 1105,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 184839,
+    "expense": 52560
+  },
+  {
+    "userId": 1105,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 163456,
+    "expense": 53010
+  },
+  {
+    "userId": 1105,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 189998,
+    "expense": 53953
+  },
+  {
+    "userId": 1106,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 30621,
+    "expense": 10825
+  },
+  {
+    "userId": 1106,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 44526,
+    "expense": 15294
+  },
+  {
+    "userId": 1106,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 48924,
+    "expense": 18419
+  },
+  {
+    "userId": 1106,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 47154,
+    "expense": 15512
+  },
+  {
+    "userId": 1106,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 59331,
+    "expense": 20023
+  },
+  {
+    "userId": 1106,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 59637,
+    "expense": 22576
+  },
+  {
+    "userId": 1107,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 34508,
+    "expense": 13096
+  },
+  {
+    "userId": 1107,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 44622,
+    "expense": 16672
+  },
+  {
+    "userId": 1107,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 59031,
+    "expense": 18745
+  },
+  {
+    "userId": 1107,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 65648,
+    "expense": 24300
+  },
+  {
+    "userId": 1107,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 61677,
+    "expense": 22662
+  },
+  {
+    "userId": 1107,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 86414,
+    "expense": 28971
+  },
+  {
+    "userId": 1108,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 41626,
+    "expense": 15994
+  },
+  {
+    "userId": 1108,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 49477,
+    "expense": 17295
+  },
+  {
+    "userId": 1108,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 60657,
+    "expense": 22720
+  },
+  {
+    "userId": 1108,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 58267,
+    "expense": 19140
+  },
+  {
+    "userId": 1108,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 57065,
+    "expense": 18624
+  },
+  {
+    "userId": 1108,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 69991,
+    "expense": 23307
+  },
+  {
+    "userId": 1109,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 43930,
+    "expense": 15059
+  },
+  {
+    "userId": 1109,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 60443,
+    "expense": 20606
+  },
+  {
+    "userId": 1109,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 60212,
+    "expense": 17675
+  },
+  {
+    "userId": 1109,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 69892,
+    "expense": 20955
+  },
+  {
+    "userId": 1109,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 65856,
+    "expense": 20330
+  },
+  {
+    "userId": 1109,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 75724,
+    "expense": 23072
+  },
+  {
+    "userId": 1110,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 45405,
+    "expense": 14976
+  },
+  {
+    "userId": 1110,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 61410,
+    "expense": 17930
+  },
+  {
+    "userId": 1110,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 56088,
+    "expense": 17254
+  },
+  {
+    "userId": 1110,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 67155,
+    "expense": 21500
+  },
+  {
+    "userId": 1110,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 84354,
+    "expense": 28092
+  },
+  {
+    "userId": 1110,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 77622,
+    "expense": 22938
+  },
+  {
+    "userId": 1111,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 99901,
+    "expense": 27720
+  },
+  {
+    "userId": 1111,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 120549,
+    "expense": 32900
+  },
+  {
+    "userId": 1111,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 116569,
+    "expense": 35334
+  },
+  {
+    "userId": 1111,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 123778,
+    "expense": 36751
+  },
+  {
+    "userId": 1111,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 131865,
+    "expense": 38855
+  },
+  {
+    "userId": 1111,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 132386,
+    "expense": 37778
+  },
+  {
+    "userId": 1112,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 95398,
+    "expense": 28892
+  },
+  {
+    "userId": 1112,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 116122,
+    "expense": 35343
+  },
+  {
+    "userId": 1112,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 109508,
+    "expense": 31723
+  },
+  {
+    "userId": 1112,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 129937,
+    "expense": 35989
+  },
+  {
+    "userId": 1112,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 124265,
+    "expense": 37899
+  },
+  {
+    "userId": 1112,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 126217,
+    "expense": 37943
+  },
+  {
+    "userId": 1113,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 88811,
+    "expense": 25726
+  },
+  {
+    "userId": 1113,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 87108,
+    "expense": 22057
+  },
+  {
+    "userId": 1113,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 90677,
+    "expense": 22866
+  },
+  {
+    "userId": 1113,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 94898,
+    "expense": 24302
+  },
+  {
+    "userId": 1113,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 107283,
+    "expense": 31243
+  },
+  {
+    "userId": 1113,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 117719,
+    "expense": 30062
+  },
+  {
+    "userId": 1114,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 1,
+    "revenue": 88481,
+    "expense": 26092
+  },
+  {
+    "userId": 1114,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 2,
+    "revenue": 96640,
+    "expense": 27848
+  },
+  {
+    "userId": 1114,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 3,
+    "revenue": 85152,
+    "expense": 26192
+  },
+  {
+    "userId": 1114,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 4,
+    "revenue": 86872,
+    "expense": 26122
+  },
+  {
+    "userId": 1114,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 5,
+    "revenue": 104291,
+    "expense": 28475
+  },
+  {
+    "userId": 1114,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 6,
+    "revenue": 101203,
+    "expense": 29253
+  },
+  {
+    "userId": 1115,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 102758,
+    "expense": 28530
+  },
+  {
+    "userId": 1115,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 128490,
+    "expense": 41128
+  },
+  {
+    "userId": 1115,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 128044,
+    "expense": 42089
+  },
+  {
+    "userId": 1115,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 124441,
+    "expense": 38968
+  },
+  {
+    "userId": 1115,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 130144,
+    "expense": 38100
+  },
+  {
+    "userId": 1115,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 129509,
+    "expense": 38546
+  },
+  {
+    "userId": 1116,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 25644,
+    "expense": 8922
+  },
+  {
+    "userId": 1116,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 29683,
+    "expense": 9006
+  },
+  {
+    "userId": 1116,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 24801,
+    "expense": 8085
+  },
+  {
+    "userId": 1116,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 30070,
+    "expense": 9953
+  },
+  {
+    "userId": 1116,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 36428,
+    "expense": 11062
+  },
+  {
+    "userId": 1116,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 30332,
+    "expense": 9588
+  },
+  {
+    "userId": 1117,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 27419,
+    "expense": 8910
+  },
+  {
+    "userId": 1117,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 32299,
+    "expense": 9839
+  },
+  {
+    "userId": 1117,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 36203,
+    "expense": 11552
+  },
+  {
+    "userId": 1117,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 32668,
+    "expense": 10538
+  },
+  {
+    "userId": 1117,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 43066,
+    "expense": 12974
+  },
+  {
+    "userId": 1117,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 38804,
+    "expense": 11117
+  },
+  {
+    "userId": 1118,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 60829,
+    "expense": 19972
+  },
+  {
+    "userId": 1118,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 75450,
+    "expense": 23410
+  },
+  {
+    "userId": 1118,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 79123,
+    "expense": 22876
+  },
+  {
+    "userId": 1118,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 77711,
+    "expense": 21677
+  },
+  {
+    "userId": 1118,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 83959,
+    "expense": 26469
+  },
+  {
+    "userId": 1118,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 94613,
+    "expense": 30367
+  },
+  {
+    "userId": 1119,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 80609,
+    "expense": 26090
+  },
+  {
+    "userId": 1119,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 71363,
+    "expense": 21661
+  },
+  {
+    "userId": 1119,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 82817,
+    "expense": 27279
+  },
+  {
+    "userId": 1119,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 116151,
+    "expense": 39748
+  },
+  {
+    "userId": 1119,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 102616,
+    "expense": 34312
+  },
+  {
+    "userId": 1119,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 120269,
+    "expense": 36703
+  },
+  {
+    "userId": 1120,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 36372,
+    "expense": 11040
+  },
+  {
+    "userId": 1120,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 36007,
+    "expense": 11600
+  },
+  {
+    "userId": 1120,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 36590,
+    "expense": 11980
+  },
+  {
+    "userId": 1120,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 34999,
+    "expense": 11417
+  },
+  {
+    "userId": 1120,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 49576,
+    "expense": 13734
+  },
+  {
+    "userId": 1120,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 53229,
+    "expense": 15901
+  },
+  {
+    "userId": 1121,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 34835,
+    "expense": 10663
+  },
+  {
+    "userId": 1121,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 39994,
+    "expense": 13178
+  },
+  {
+    "userId": 1121,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 41804,
+    "expense": 13001
+  },
+  {
+    "userId": 1121,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 54281,
+    "expense": 17251
+  },
+  {
+    "userId": 1121,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 58305,
+    "expense": 19487
+  },
+  {
+    "userId": 1121,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 63280,
+    "expense": 19521
+  },
+  {
+    "userId": 1122,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 14293,
+    "expense": 4355
+  },
+  {
+    "userId": 1122,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 20055,
+    "expense": 6519
+  },
+  {
+    "userId": 1122,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 19194,
+    "expense": 5715
+  },
+  {
+    "userId": 1122,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 20719,
+    "expense": 6471
+  },
+  {
+    "userId": 1122,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 26644,
+    "expense": 8525
+  },
+  {
+    "userId": 1122,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 28118,
+    "expense": 9330
+  },
+  {
+    "userId": 1123,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 100679,
+    "expense": 31265
+  },
+  {
+    "userId": 1123,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 94165,
+    "expense": 30413
+  },
+  {
+    "userId": 1123,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 107198,
+    "expense": 36974
+  },
+  {
+    "userId": 1123,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 152384,
+    "expense": 53222
+  },
+  {
+    "userId": 1123,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 150090,
+    "expense": 51285
+  },
+  {
+    "userId": 1123,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 145819,
+    "expense": 49629
+  },
+  {
+    "userId": 1124,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 14880,
+    "expense": 4696
+  },
+  {
+    "userId": 1124,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 16124,
+    "expense": 5500
+  },
+  {
+    "userId": 1124,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 19149,
+    "expense": 6925
+  },
+  {
+    "userId": 1124,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 21993,
+    "expense": 7671
+  },
+  {
+    "userId": 1124,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 24327,
+    "expense": 7674
+  },
+  {
+    "userId": 1124,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 28488,
+    "expense": 8997
+  },
+  {
+    "userId": 1125,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 94859,
+    "expense": 30200
+  },
+  {
+    "userId": 1125,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 106418,
+    "expense": 29416
+  },
+  {
+    "userId": 1125,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 87556,
+    "expense": 24422
+  },
+  {
+    "userId": 1125,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 95043,
+    "expense": 28663
+  },
+  {
+    "userId": 1125,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 120493,
+    "expense": 34465
+  },
+  {
+    "userId": 1125,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 112140,
+    "expense": 32787
+  },
+  {
+    "userId": 1126,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 34620,
+    "expense": 12167
+  },
+  {
+    "userId": 1126,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 45149,
+    "expense": 13094
+  },
+  {
+    "userId": 1126,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 45799,
+    "expense": 14295
+  },
+  {
+    "userId": 1126,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 51057,
+    "expense": 16785
+  },
+  {
+    "userId": 1126,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 59522,
+    "expense": 17457
+  },
+  {
+    "userId": 1126,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 67555,
+    "expense": 22244
+  },
+  {
+    "userId": 1127,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 1,
+    "revenue": 20675,
+    "expense": 7146
+  },
+  {
+    "userId": 1127,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 2,
+    "revenue": 26953,
+    "expense": 8740
+  },
+  {
+    "userId": 1127,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 3,
+    "revenue": 26881,
+    "expense": 9331
+  },
+  {
+    "userId": 1127,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 4,
+    "revenue": 34500,
+    "expense": 10555
+  },
+  {
+    "userId": 1127,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 5,
+    "revenue": 37505,
+    "expense": 12381
+  },
+  {
+    "userId": 1127,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 6,
+    "revenue": 37904,
+    "expense": 12979
+  },
+  {
+    "userId": 1128,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 14008,
+    "expense": 4488
+  },
+  {
+    "userId": 1128,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 14838,
+    "expense": 4923
+  },
+  {
+    "userId": 1128,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 20759,
+    "expense": 7104
+  },
+  {
+    "userId": 1128,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 24121,
+    "expense": 8158
+  },
+  {
+    "userId": 1128,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 26521,
+    "expense": 8613
+  },
+  {
+    "userId": 1128,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 32270,
+    "expense": 11801
+  },
+  {
+    "userId": 1129,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 1,
+    "revenue": 25377,
+    "expense": 7773
+  },
+  {
+    "userId": 1129,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 2,
+    "revenue": 31778,
+    "expense": 9715
+  },
+  {
+    "userId": 1129,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 3,
+    "revenue": 37043,
+    "expense": 10727
+  },
+  {
+    "userId": 1129,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 4,
+    "revenue": 35701,
+    "expense": 11317
+  },
+  {
+    "userId": 1129,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 5,
+    "revenue": 35733,
+    "expense": 10137
+  },
+  {
+    "userId": 1129,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 6,
+    "revenue": 38943,
+    "expense": 11391
+  },
+  {
+    "userId": 1130,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 65164,
+    "expense": 21741
+  },
+  {
+    "userId": 1130,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 56291,
+    "expense": 16767
+  },
+  {
+    "userId": 1130,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 73651,
+    "expense": 24199
+  },
+  {
+    "userId": 1130,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 79873,
+    "expense": 24622
+  },
+  {
+    "userId": 1130,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 70715,
+    "expense": 20389
+  },
+  {
+    "userId": 1130,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 81310,
+    "expense": 25290
+  },
+  {
+    "userId": 1131,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 34689,
+    "expense": 10220
+  },
+  {
+    "userId": 1131,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 33341,
+    "expense": 10785
+  },
+  {
+    "userId": 1131,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 43047,
+    "expense": 14559
+  },
+  {
+    "userId": 1131,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 51043,
+    "expense": 14740
+  },
+  {
+    "userId": 1131,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 49322,
+    "expense": 16664
+  },
+  {
+    "userId": 1131,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 59460,
+    "expense": 19254
+  },
+  {
+    "userId": 1132,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 69818,
+    "expense": 21453
+  },
+  {
+    "userId": 1132,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 79849,
+    "expense": 23319
+  },
+  {
+    "userId": 1132,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 80162,
+    "expense": 25247
+  },
+  {
+    "userId": 1132,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 83157,
+    "expense": 24358
+  },
+  {
+    "userId": 1132,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 79020,
+    "expense": 24004
+  },
+  {
+    "userId": 1132,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 90520,
+    "expense": 29509
+  },
+  {
+    "userId": 1133,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 55049,
+    "expense": 17192
+  },
+  {
+    "userId": 1133,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 59258,
+    "expense": 18736
+  },
+  {
+    "userId": 1133,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 56026,
+    "expense": 19088
+  },
+  {
+    "userId": 1133,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 64025,
+    "expense": 20874
+  },
+  {
+    "userId": 1133,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 61641,
+    "expense": 20132
+  },
+  {
+    "userId": 1133,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 74299,
+    "expense": 23676
+  },
+  {
+    "userId": 1134,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 51690,
+    "expense": 16791
+  },
+  {
+    "userId": 1134,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 52148,
+    "expense": 16273
+  },
+  {
+    "userId": 1134,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 67475,
+    "expense": 21129
+  },
+  {
+    "userId": 1134,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 59412,
+    "expense": 19254
+  },
+  {
+    "userId": 1134,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 75297,
+    "expense": 24315
+  },
+  {
+    "userId": 1134,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 84249,
+    "expense": 27229
+  },
+  {
+    "userId": 1135,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 39647,
+    "expense": 13496
+  },
+  {
+    "userId": 1135,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 42463,
+    "expense": 13341
+  },
+  {
+    "userId": 1135,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 40582,
+    "expense": 13332
+  },
+  {
+    "userId": 1135,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 38973,
+    "expense": 12867
+  },
+  {
+    "userId": 1135,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 46800,
+    "expense": 15842
+  },
+  {
+    "userId": 1135,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 39903,
+    "expense": 14022
+  },
+  {
+    "userId": 1136,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 74529,
+    "expense": 21639
+  },
+  {
+    "userId": 1136,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 98871,
+    "expense": 32914
+  },
+  {
+    "userId": 1136,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 107576,
+    "expense": 35070
+  },
+  {
+    "userId": 1136,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 125479,
+    "expense": 37016
+  },
+  {
+    "userId": 1136,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 117067,
+    "expense": 38695
+  },
+  {
+    "userId": 1136,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 129300,
+    "expense": 42308
+  },
+  {
+    "userId": 1137,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 130399,
+    "expense": 36036
+  },
+  {
+    "userId": 1137,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 117731,
+    "expense": 33355
+  },
+  {
+    "userId": 1137,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 160679,
+    "expense": 48762
+  },
+  {
+    "userId": 1137,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 176618,
+    "expense": 50029
+  },
+  {
+    "userId": 1137,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 179823,
+    "expense": 53548
+  },
+  {
+    "userId": 1137,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 220124,
+    "expense": 68552
+  },
+  {
+    "userId": 1138,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 1,
+    "revenue": 83427,
+    "expense": 24646
+  },
+  {
+    "userId": 1138,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 2,
+    "revenue": 89379,
+    "expense": 26551
+  },
+  {
+    "userId": 1138,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 3,
+    "revenue": 80246,
+    "expense": 25449
+  },
+  {
+    "userId": 1138,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 4,
+    "revenue": 83564,
+    "expense": 26649
+  },
+  {
+    "userId": 1138,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 5,
+    "revenue": 98000,
+    "expense": 30972
+  },
+  {
+    "userId": 1138,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 6,
+    "revenue": 112614,
+    "expense": 34731
+  },
+  {
+    "userId": 1139,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 22144,
+    "expense": 7511
+  },
+  {
+    "userId": 1139,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 30346,
+    "expense": 10177
+  },
+  {
+    "userId": 1139,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 28941,
+    "expense": 9357
+  },
+  {
+    "userId": 1139,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 29300,
+    "expense": 9238
+  },
+  {
+    "userId": 1139,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 32698,
+    "expense": 11086
+  },
+  {
+    "userId": 1139,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 36821,
+    "expense": 11043
+  },
+  {
+    "userId": 1140,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 56807,
+    "expense": 16070
+  },
+  {
+    "userId": 1140,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 67364,
+    "expense": 21032
+  },
+  {
+    "userId": 1140,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 84972,
+    "expense": 25886
+  },
+  {
+    "userId": 1140,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 91984,
+    "expense": 27798
+  },
+  {
+    "userId": 1140,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 87601,
+    "expense": 24688
+  },
+  {
+    "userId": 1140,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 87280,
+    "expense": 27078
+  },
+  {
+    "userId": 1141,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 1,
+    "revenue": 52411,
+    "expense": 16261
+  },
+  {
+    "userId": 1141,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 2,
+    "revenue": 62674,
+    "expense": 20526
+  },
+  {
+    "userId": 1141,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 3,
+    "revenue": 69078,
+    "expense": 23015
+  },
+  {
+    "userId": 1141,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 4,
+    "revenue": 65928,
+    "expense": 21580
+  },
+  {
+    "userId": 1141,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 5,
+    "revenue": 68318,
+    "expense": 20261
+  },
+  {
+    "userId": 1141,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 6,
+    "revenue": 76817,
+    "expense": 23624
+  },
+  {
+    "userId": 1142,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 78680,
+    "expense": 24790
+  },
+  {
+    "userId": 1142,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 84095,
+    "expense": 27111
+  },
+  {
+    "userId": 1142,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 104288,
+    "expense": 36247
+  },
+  {
+    "userId": 1142,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 91679,
+    "expense": 27382
+  },
+  {
+    "userId": 1142,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 104457,
+    "expense": 31334
+  },
+  {
+    "userId": 1142,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 134915,
+    "expense": 44203
+  },
+  {
+    "userId": 1143,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 1,
+    "revenue": 95139,
+    "expense": 26668
+  },
+  {
+    "userId": 1143,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 2,
+    "revenue": 86690,
+    "expense": 25170
+  },
+  {
+    "userId": 1143,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 3,
+    "revenue": 87971,
+    "expense": 26306
+  },
+  {
+    "userId": 1143,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 4,
+    "revenue": 93508,
+    "expense": 23997
+  },
+  {
+    "userId": 1143,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 5,
+    "revenue": 83810,
+    "expense": 24692
+  },
+  {
+    "userId": 1143,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 6,
+    "revenue": 95071,
+    "expense": 25421
+  },
+  {
+    "userId": 1144,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 134694,
+    "expense": 40495
+  },
+  {
+    "userId": 1144,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 150175,
+    "expense": 42961
+  },
+  {
+    "userId": 1144,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 162207,
+    "expense": 53439
+  },
+  {
+    "userId": 1144,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 176685,
+    "expense": 55727
+  },
+  {
+    "userId": 1144,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 204946,
+    "expense": 60763
+  },
+  {
+    "userId": 1144,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 189659,
+    "expense": 56046
+  },
+  {
+    "userId": 1145,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 78683,
+    "expense": 22890
+  },
+  {
+    "userId": 1145,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 93675,
+    "expense": 27760
+  },
+  {
+    "userId": 1145,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 105182,
+    "expense": 33294
+  },
+  {
+    "userId": 1145,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 90355,
+    "expense": 28791
+  },
+  {
+    "userId": 1145,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 107816,
+    "expense": 31378
+  },
+  {
+    "userId": 1145,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 119599,
+    "expense": 36832
+  },
+  {
+    "userId": 1146,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 37861,
+    "expense": 12193
+  },
+  {
+    "userId": 1146,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 43003,
+    "expense": 12848
+  },
+  {
+    "userId": 1146,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 53861,
+    "expense": 16521
+  },
+  {
+    "userId": 1146,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 54231,
+    "expense": 18924
+  },
+  {
+    "userId": 1146,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 60069,
+    "expense": 20760
+  },
+  {
+    "userId": 1146,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 73776,
+    "expense": 21887
+  },
+  {
+    "userId": 1147,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 27122,
+    "expense": 8732
+  },
+  {
+    "userId": 1147,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 31622,
+    "expense": 9887
+  },
+  {
+    "userId": 1147,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 42046,
+    "expense": 13273
+  },
+  {
+    "userId": 1147,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 45112,
+    "expense": 13505
+  },
+  {
+    "userId": 1147,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 49080,
+    "expense": 14043
+  },
+  {
+    "userId": 1147,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 52315,
+    "expense": 15543
+  },
+  {
+    "userId": 1148,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 41705,
+    "expense": 13455
+  },
+  {
+    "userId": 1148,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 41907,
+    "expense": 12542
+  },
+  {
+    "userId": 1148,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 46933,
+    "expense": 15119
+  },
+  {
+    "userId": 1148,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 54533,
+    "expense": 15028
+  },
+  {
+    "userId": 1148,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 60795,
+    "expense": 18730
+  },
+  {
+    "userId": 1148,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 60814,
+    "expense": 19521
+  },
+  {
+    "userId": 1149,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 120845,
+    "expense": 34684
+  },
+  {
+    "userId": 1149,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 143385,
+    "expense": 39837
+  },
+  {
+    "userId": 1149,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 173168,
+    "expense": 54946
+  },
+  {
+    "userId": 1149,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 193997,
+    "expense": 61251
+  },
+  {
+    "userId": 1149,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 165997,
+    "expense": 51055
+  },
+  {
+    "userId": 1149,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 234382,
+    "expense": 63512
+  },
+  {
+    "userId": 1150,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 72706,
+    "expense": 21125
+  },
+  {
+    "userId": 1150,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 73153,
+    "expense": 21097
+  },
+  {
+    "userId": 1150,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 76039,
+    "expense": 23133
+  },
+  {
+    "userId": 1150,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 81335,
+    "expense": 23478
+  },
+  {
+    "userId": 1150,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 83142,
+    "expense": 22683
+  },
+  {
+    "userId": 1150,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 103787,
+    "expense": 27116
+  },
+  {
+    "userId": 1151,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 37190,
+    "expense": 10896
+  },
+  {
+    "userId": 1151,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 37967,
+    "expense": 12196
+  },
+  {
+    "userId": 1151,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 32965,
+    "expense": 9511
+  },
+  {
+    "userId": 1151,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 28993,
+    "expense": 8574
+  },
+  {
+    "userId": 1151,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 30595,
+    "expense": 10170
+  },
+  {
+    "userId": 1151,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 24892,
+    "expense": 7533
+  },
+  {
+    "userId": 1152,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 10482,
+    "expense": 3869
+  },
+  {
+    "userId": 1152,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 14073,
+    "expense": 4564
+  },
+  {
+    "userId": 1152,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 16694,
+    "expense": 5425
+  },
+  {
+    "userId": 1152,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 16319,
+    "expense": 5150
+  },
+  {
+    "userId": 1152,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 18791,
+    "expense": 6498
+  },
+  {
+    "userId": 1152,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 21328,
+    "expense": 7656
+  },
+  {
+    "userId": 1153,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 111885,
+    "expense": 33225
+  },
+  {
+    "userId": 1153,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 97639,
+    "expense": 32681
+  },
+  {
+    "userId": 1153,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 115801,
+    "expense": 36533
+  },
+  {
+    "userId": 1153,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 145088,
+    "expense": 44086
+  },
+  {
+    "userId": 1153,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 153283,
+    "expense": 46580
+  },
+  {
+    "userId": 1153,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 166642,
+    "expense": 55684
+  },
+  {
+    "userId": 1154,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 1,
+    "revenue": 12710,
+    "expense": 4081
+  },
+  {
+    "userId": 1154,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 2,
+    "revenue": 15306,
+    "expense": 5140
+  },
+  {
+    "userId": 1154,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 3,
+    "revenue": 16180,
+    "expense": 4716
+  },
+  {
+    "userId": 1154,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 4,
+    "revenue": 21791,
+    "expense": 7607
+  },
+  {
+    "userId": 1154,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 5,
+    "revenue": 21951,
+    "expense": 6480
+  },
+  {
+    "userId": 1154,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 6,
+    "revenue": 24826,
+    "expense": 8093
+  },
+  {
+    "userId": 1155,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 1,
+    "revenue": 111908,
+    "expense": 32668
+  },
+  {
+    "userId": 1155,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 2,
+    "revenue": 112075,
+    "expense": 35389
+  },
+  {
+    "userId": 1155,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 3,
+    "revenue": 116970,
+    "expense": 36988
+  },
+  {
+    "userId": 1155,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 4,
+    "revenue": 85271,
+    "expense": 23368
+  },
+  {
+    "userId": 1155,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 5,
+    "revenue": 89733,
+    "expense": 24442
+  },
+  {
+    "userId": 1155,
+    "ageGroup": "36-45",
+    "gender": "Transgender",
+    "month": 6,
+    "revenue": 81273,
+    "expense": 25792
+  },
+  {
+    "userId": 1156,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 142055,
+    "expense": 43814
+  },
+  {
+    "userId": 1156,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 163346,
+    "expense": 45599
+  },
+  {
+    "userId": 1156,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 156001,
+    "expense": 42860
+  },
+  {
+    "userId": 1156,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 221603,
+    "expense": 72787
+  },
+  {
+    "userId": 1156,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 194709,
+    "expense": 56388
+  },
+  {
+    "userId": 1156,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 245895,
+    "expense": 77652
+  },
+  {
+    "userId": 1157,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 106319,
+    "expense": 29075
+  },
+  {
+    "userId": 1157,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 92696,
+    "expense": 27444
+  },
+  {
+    "userId": 1157,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 114675,
+    "expense": 35151
+  },
+  {
+    "userId": 1157,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 120493,
+    "expense": 37895
+  },
+  {
+    "userId": 1157,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 150586,
+    "expense": 41737
+  },
+  {
+    "userId": 1157,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 163963,
+    "expense": 51171
+  },
+  {
+    "userId": 1158,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 1,
+    "revenue": 72877,
+    "expense": 22723
+  },
+  {
+    "userId": 1158,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 2,
+    "revenue": 93404,
+    "expense": 32122
+  },
+  {
+    "userId": 1158,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 3,
+    "revenue": 102839,
+    "expense": 30394
+  },
+  {
+    "userId": 1158,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 4,
+    "revenue": 119087,
+    "expense": 36850
+  },
+  {
+    "userId": 1158,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 5,
+    "revenue": 115129,
+    "expense": 37017
+  },
+  {
+    "userId": 1158,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 6,
+    "revenue": 120862,
+    "expense": 42350
+  },
+  {
+    "userId": 1159,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 151885,
+    "expense": 44359
+  },
+  {
+    "userId": 1159,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 148334,
+    "expense": 40966
+  },
+  {
+    "userId": 1159,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 175953,
+    "expense": 55138
+  },
+  {
+    "userId": 1159,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 170002,
+    "expense": 51090
+  },
+  {
+    "userId": 1159,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 171781,
+    "expense": 55275
+  },
+  {
+    "userId": 1159,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 197572,
+    "expense": 58937
+  },
+  {
+    "userId": 1160,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 15691,
+    "expense": 4940
+  },
+  {
+    "userId": 1160,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 15358,
+    "expense": 4832
+  },
+  {
+    "userId": 1160,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 19178,
+    "expense": 5856
+  },
+  {
+    "userId": 1160,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 17419,
+    "expense": 5432
+  },
+  {
+    "userId": 1160,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 22126,
+    "expense": 7649
+  },
+  {
+    "userId": 1160,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 22158,
+    "expense": 7522
+  },
+  {
+    "userId": 1161,
+    "ageGroup": "56+",
+    "gender": "Transgender",
+    "month": 1,
+    "revenue": 20595,
+    "expense": 6341
+  },
+  {
+    "userId": 1161,
+    "ageGroup": "56+",
+    "gender": "Transgender",
+    "month": 2,
+    "revenue": 17862,
+    "expense": 5666
+  },
+  {
+    "userId": 1161,
+    "ageGroup": "56+",
+    "gender": "Transgender",
+    "month": 3,
+    "revenue": 20989,
+    "expense": 6436
+  },
+  {
+    "userId": 1161,
+    "ageGroup": "56+",
+    "gender": "Transgender",
+    "month": 4,
+    "revenue": 25406,
+    "expense": 8519
+  },
+  {
+    "userId": 1161,
+    "ageGroup": "56+",
+    "gender": "Transgender",
+    "month": 5,
+    "revenue": 23142,
+    "expense": 7210
+  },
+  {
+    "userId": 1161,
+    "ageGroup": "56+",
+    "gender": "Transgender",
+    "month": 6,
+    "revenue": 30673,
+    "expense": 10792
+  },
+  {
+    "userId": 1162,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 67937,
+    "expense": 20550
+  },
+  {
+    "userId": 1162,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 87484,
+    "expense": 27260
+  },
+  {
+    "userId": 1162,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 76029,
+    "expense": 22056
+  },
+  {
+    "userId": 1162,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 101885,
+    "expense": 29809
+  },
+  {
+    "userId": 1162,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 107426,
+    "expense": 30987
+  },
+  {
+    "userId": 1162,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 96930,
+    "expense": 31888
+  },
+  {
+    "userId": 1163,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 1,
+    "revenue": 32076,
+    "expense": 10305
+  },
+  {
+    "userId": 1163,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 2,
+    "revenue": 29588,
+    "expense": 9226
+  },
+  {
+    "userId": 1163,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 3,
+    "revenue": 31041,
+    "expense": 9108
+  },
+  {
+    "userId": 1163,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 4,
+    "revenue": 23248,
+    "expense": 6894
+  },
+  {
+    "userId": 1163,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 5,
+    "revenue": 28235,
+    "expense": 8267
+  },
+  {
+    "userId": 1163,
+    "ageGroup": "26-35",
+    "gender": "Transgender",
+    "month": 6,
+    "revenue": 25595,
+    "expense": 8084
+  },
+  {
+    "userId": 1164,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 42788,
+    "expense": 14601
+  },
+  {
+    "userId": 1164,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 44818,
+    "expense": 14206
+  },
+  {
+    "userId": 1164,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 46530,
+    "expense": 16210
+  },
+  {
+    "userId": 1164,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 48185,
+    "expense": 16252
+  },
+  {
+    "userId": 1164,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 51066,
+    "expense": 15052
+  },
+  {
+    "userId": 1164,
+    "ageGroup": "56+",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 60941,
+    "expense": 18775
+  },
+  {
+    "userId": 1165,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 20574,
+    "expense": 6611
+  },
+  {
+    "userId": 1165,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 22796,
+    "expense": 7666
+  },
+  {
+    "userId": 1165,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 24846,
+    "expense": 8875
+  },
+  {
+    "userId": 1165,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 24011,
+    "expense": 9003
+  },
+  {
+    "userId": 1165,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 26342,
+    "expense": 9609
+  },
+  {
+    "userId": 1165,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 37673,
+    "expense": 12912
+  },
+  {
+    "userId": 1166,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 16158,
+    "expense": 5936
+  },
+  {
+    "userId": 1166,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 16561,
+    "expense": 5752
+  },
+  {
+    "userId": 1166,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 21338,
+    "expense": 6930
+  },
+  {
+    "userId": 1166,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 18230,
+    "expense": 6802
+  },
+  {
+    "userId": 1166,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 26703,
+    "expense": 8656
+  },
+  {
+    "userId": 1166,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 27950,
+    "expense": 9532
+  },
+  {
+    "userId": 1167,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 75335,
+    "expense": 23260
+  },
+  {
+    "userId": 1167,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 88704,
+    "expense": 24439
+  },
+  {
+    "userId": 1167,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 87816,
+    "expense": 27972
+  },
+  {
+    "userId": 1167,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 69097,
+    "expense": 22562
+  },
+  {
+    "userId": 1167,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 66053,
+    "expense": 21496
+  },
+  {
+    "userId": 1167,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 73301,
+    "expense": 22977
+  },
+  {
+    "userId": 1168,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 59735,
+    "expense": 18273
+  },
+  {
+    "userId": 1168,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 79540,
+    "expense": 23084
+  },
+  {
+    "userId": 1168,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 79951,
+    "expense": 24283
+  },
+  {
+    "userId": 1168,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 78394,
+    "expense": 24644
+  },
+  {
+    "userId": 1168,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 91760,
+    "expense": 26785
+  },
+  {
+    "userId": 1168,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 91344,
+    "expense": 27109
+  },
+  {
+    "userId": 1169,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 79952,
+    "expense": 23126
+  },
+  {
+    "userId": 1169,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 82794,
+    "expense": 27624
+  },
+  {
+    "userId": 1169,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 92755,
+    "expense": 31352
+  },
+  {
+    "userId": 1169,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 96735,
+    "expense": 31361
+  },
+  {
+    "userId": 1169,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 104451,
+    "expense": 31889
+  },
+  {
+    "userId": 1169,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 102944,
+    "expense": 33582
+  },
+  {
+    "userId": 1170,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 23617,
+    "expense": 8707
+  },
+  {
+    "userId": 1170,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 29453,
+    "expense": 11285
+  },
+  {
+    "userId": 1170,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 24662,
+    "expense": 8902
+  },
+  {
+    "userId": 1170,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 28513,
+    "expense": 10611
+  },
+  {
+    "userId": 1170,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 37746,
+    "expense": 12037
+  },
+  {
+    "userId": 1170,
+    "ageGroup": "18-25",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 42169,
+    "expense": 13931
+  },
+  {
+    "userId": 1171,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 59994,
+    "expense": 15913
+  },
+  {
+    "userId": 1171,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 68875,
+    "expense": 20203
+  },
+  {
+    "userId": 1171,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 76426,
+    "expense": 21791
+  },
+  {
+    "userId": 1171,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 92762,
+    "expense": 25203
+  },
+  {
+    "userId": 1171,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 97716,
+    "expense": 25402
+  },
+  {
+    "userId": 1171,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 119027,
+    "expense": 35571
+  },
+  {
+    "userId": 1172,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 1,
+    "revenue": 79864,
+    "expense": 21166
+  },
+  {
+    "userId": 1172,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 2,
+    "revenue": 87680,
+    "expense": 24680
+  },
+  {
+    "userId": 1172,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 3,
+    "revenue": 85618,
+    "expense": 25976
+  },
+  {
+    "userId": 1172,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 4,
+    "revenue": 96417,
+    "expense": 25001
+  },
+  {
+    "userId": 1172,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 5,
+    "revenue": 118618,
+    "expense": 35995
+  },
+  {
+    "userId": 1172,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 6,
+    "revenue": 129218,
+    "expense": 34904
+  },
+  {
+    "userId": 1173,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 15828,
+    "expense": 6050
+  },
+  {
+    "userId": 1173,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 15722,
+    "expense": 5989
+  },
+  {
+    "userId": 1173,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 18113,
+    "expense": 5833
+  },
+  {
+    "userId": 1173,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 20123,
+    "expense": 6531
+  },
+  {
+    "userId": 1173,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 21965,
+    "expense": 8377
+  },
+  {
+    "userId": 1173,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 30464,
+    "expense": 11644
+  },
+  {
+    "userId": 1174,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 97967,
+    "expense": 28254
+  },
+  {
+    "userId": 1174,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 122202,
+    "expense": 33928
+  },
+  {
+    "userId": 1174,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 131713,
+    "expense": 43060
+  },
+  {
+    "userId": 1174,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 149020,
+    "expense": 43737
+  },
+  {
+    "userId": 1174,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 160714,
+    "expense": 52700
+  },
+  {
+    "userId": 1174,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 128222,
+    "expense": 39254
+  },
+  {
+    "userId": 1175,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 1,
+    "revenue": 46473,
+    "expense": 11913
+  },
+  {
+    "userId": 1175,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 2,
+    "revenue": 43886,
+    "expense": 11844
+  },
+  {
+    "userId": 1175,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 3,
+    "revenue": 44992,
+    "expense": 13764
+  },
+  {
+    "userId": 1175,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 4,
+    "revenue": 44539,
+    "expense": 12895
+  },
+  {
+    "userId": 1175,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 5,
+    "revenue": 40795,
+    "expense": 11047
+  },
+  {
+    "userId": 1175,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 6,
+    "revenue": 30610,
+    "expense": 8073
+  },
+  {
+    "userId": 1176,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 42275,
+    "expense": 11836
+  },
+  {
+    "userId": 1176,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 39461,
+    "expense": 12742
+  },
+  {
+    "userId": 1176,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 36185,
+    "expense": 10585
+  },
+  {
+    "userId": 1176,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 38909,
+    "expense": 12347
+  },
+  {
+    "userId": 1176,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 33891,
+    "expense": 10692
+  },
+  {
+    "userId": 1176,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 28416,
+    "expense": 8441
+  },
+  {
+    "userId": 1177,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 17674,
+    "expense": 4952
+  },
+  {
+    "userId": 1177,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 20916,
+    "expense": 6566
+  },
+  {
+    "userId": 1177,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 23628,
+    "expense": 7652
+  },
+  {
+    "userId": 1177,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 21934,
+    "expense": 6704
+  },
+  {
+    "userId": 1177,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 27704,
+    "expense": 8282
+  },
+  {
+    "userId": 1177,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 24685,
+    "expense": 8061
+  },
+  {
+    "userId": 1178,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 34944,
+    "expense": 10979
+  },
+  {
+    "userId": 1178,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 33380,
+    "expense": 11590
+  },
+  {
+    "userId": 1178,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 35694,
+    "expense": 11788
+  },
+  {
+    "userId": 1178,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 35568,
+    "expense": 10462
+  },
+  {
+    "userId": 1178,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 39356,
+    "expense": 12719
+  },
+  {
+    "userId": 1178,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 43543,
+    "expense": 12692
+  },
+  {
+    "userId": 1179,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 42535,
+    "expense": 14015
+  },
+  {
+    "userId": 1179,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 57132,
+    "expense": 21904
+  },
+  {
+    "userId": 1179,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 61702,
+    "expense": 19935
+  },
+  {
+    "userId": 1179,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 76540,
+    "expense": 26633
+  },
+  {
+    "userId": 1179,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 89417,
+    "expense": 29825
+  },
+  {
+    "userId": 1179,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 94497,
+    "expense": 32330
+  },
+  {
+    "userId": 1180,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 34093,
+    "expense": 10312
+  },
+  {
+    "userId": 1180,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 35307,
+    "expense": 10307
+  },
+  {
+    "userId": 1180,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 44943,
+    "expense": 14863
+  },
+  {
+    "userId": 1180,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 40291,
+    "expense": 12490
+  },
+  {
+    "userId": 1180,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 51296,
+    "expense": 17960
+  },
+  {
+    "userId": 1180,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 57296,
+    "expense": 18531
+  },
+  {
+    "userId": 1181,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 84671,
+    "expense": 24052
+  },
+  {
+    "userId": 1181,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 75659,
+    "expense": 20332
+  },
+  {
+    "userId": 1181,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 87350,
+    "expense": 26189
+  },
+  {
+    "userId": 1181,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 85180,
+    "expense": 24190
+  },
+  {
+    "userId": 1181,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 109209,
+    "expense": 31015
+  },
+  {
+    "userId": 1181,
+    "ageGroup": "46-55",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 136538,
+    "expense": 35535
+  },
+  {
+    "userId": 1182,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 37210,
+    "expense": 10259
+  },
+  {
+    "userId": 1182,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 52760,
+    "expense": 14582
+  },
+  {
+    "userId": 1182,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 58069,
+    "expense": 16673
+  },
+  {
+    "userId": 1182,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 61047,
+    "expense": 16265
+  },
+  {
+    "userId": 1182,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 68435,
+    "expense": 20749
+  },
+  {
+    "userId": 1182,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 58210,
+    "expense": 15934
+  },
+  {
+    "userId": 1183,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 39443,
+    "expense": 13127
+  },
+  {
+    "userId": 1183,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 52459,
+    "expense": 17732
+  },
+  {
+    "userId": 1183,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 49980,
+    "expense": 14873
+  },
+  {
+    "userId": 1183,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 63820,
+    "expense": 20760
+  },
+  {
+    "userId": 1183,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 78880,
+    "expense": 23223
+  },
+  {
+    "userId": 1183,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 67529,
+    "expense": 22817
+  },
+  {
+    "userId": 1184,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 110025,
+    "expense": 33483
+  },
+  {
+    "userId": 1184,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 115916,
+    "expense": 32495
+  },
+  {
+    "userId": 1184,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 126105,
+    "expense": 38726
+  },
+  {
+    "userId": 1184,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 152192,
+    "expense": 44760
+  },
+  {
+    "userId": 1184,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 155435,
+    "expense": 50164
+  },
+  {
+    "userId": 1184,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 188526,
+    "expense": 51459
+  },
+  {
+    "userId": 1185,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 55340,
+    "expense": 16931
+  },
+  {
+    "userId": 1185,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 62857,
+    "expense": 20903
+  },
+  {
+    "userId": 1185,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 59378,
+    "expense": 20403
+  },
+  {
+    "userId": 1185,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 64404,
+    "expense": 22564
+  },
+  {
+    "userId": 1185,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 76182,
+    "expense": 25966
+  },
+  {
+    "userId": 1185,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 77295,
+    "expense": 24322
+  },
+  {
+    "userId": 1186,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 70085,
+    "expense": 21095
+  },
+  {
+    "userId": 1186,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 75469,
+    "expense": 20631
+  },
+  {
+    "userId": 1186,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 95014,
+    "expense": 26028
+  },
+  {
+    "userId": 1186,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 103448,
+    "expense": 30434
+  },
+  {
+    "userId": 1186,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 117543,
+    "expense": 35434
+  },
+  {
+    "userId": 1186,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 123260,
+    "expense": 34565
+  },
+  {
+    "userId": 1187,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 31008,
+    "expense": 9037
+  },
+  {
+    "userId": 1187,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 26903,
+    "expense": 8020
+  },
+  {
+    "userId": 1187,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 30277,
+    "expense": 8707
+  },
+  {
+    "userId": 1187,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 28092,
+    "expense": 7127
+  },
+  {
+    "userId": 1187,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 31899,
+    "expense": 9099
+  },
+  {
+    "userId": 1187,
+    "ageGroup": "46-55",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 31382,
+    "expense": 9438
+  },
+  {
+    "userId": 1188,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 63607,
+    "expense": 17519
+  },
+  {
+    "userId": 1188,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 55055,
+    "expense": 15029
+  },
+  {
+    "userId": 1188,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 78668,
+    "expense": 24921
+  },
+  {
+    "userId": 1188,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 72087,
+    "expense": 20421
+  },
+  {
+    "userId": 1188,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 80202,
+    "expense": 22649
+  },
+  {
+    "userId": 1188,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 101313,
+    "expense": 30474
+  },
+  {
+    "userId": 1189,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 1,
+    "revenue": 114254,
+    "expense": 32638
+  },
+  {
+    "userId": 1189,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 2,
+    "revenue": 96138,
+    "expense": 25585
+  },
+  {
+    "userId": 1189,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 3,
+    "revenue": 126858,
+    "expense": 34138
+  },
+  {
+    "userId": 1189,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 4,
+    "revenue": 136561,
+    "expense": 39328
+  },
+  {
+    "userId": 1189,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 5,
+    "revenue": 120626,
+    "expense": 32940
+  },
+  {
+    "userId": 1189,
+    "ageGroup": "46-55",
+    "gender": "Transgender",
+    "month": 6,
+    "revenue": 121453,
+    "expense": 32320
+  },
+  {
+    "userId": 1190,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 96205,
+    "expense": 32899
+  },
+  {
+    "userId": 1190,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 83060,
+    "expense": 27362
+  },
+  {
+    "userId": 1190,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 83874,
+    "expense": 25758
+  },
+  {
+    "userId": 1190,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 67434,
+    "expense": 19696
+  },
+  {
+    "userId": 1190,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 82439,
+    "expense": 27122
+  },
+  {
+    "userId": 1190,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 74993,
+    "expense": 22851
+  },
+  {
+    "userId": 1191,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 86055,
+    "expense": 23528
+  },
+  {
+    "userId": 1191,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 109858,
+    "expense": 35001
+  },
+  {
+    "userId": 1191,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 102457,
+    "expense": 29628
+  },
+  {
+    "userId": 1191,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 100042,
+    "expense": 27164
+  },
+  {
+    "userId": 1191,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 119150,
+    "expense": 34283
+  },
+  {
+    "userId": 1191,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 142255,
+    "expense": 41862
+  },
+  {
+    "userId": 1192,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 68406,
+    "expense": 21089
+  },
+  {
+    "userId": 1192,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 69073,
+    "expense": 22548
+  },
+  {
+    "userId": 1192,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 71558,
+    "expense": 20609
+  },
+  {
+    "userId": 1192,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 72316,
+    "expense": 22378
+  },
+  {
+    "userId": 1192,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 87710,
+    "expense": 25227
+  },
+  {
+    "userId": 1192,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 91773,
+    "expense": 28858
+  },
+  {
+    "userId": 1193,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 65908,
+    "expense": 18674
+  },
+  {
+    "userId": 1193,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 64478,
+    "expense": 20780
+  },
+  {
+    "userId": 1193,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 76618,
+    "expense": 24763
+  },
+  {
+    "userId": 1193,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 84245,
+    "expense": 25706
+  },
+  {
+    "userId": 1193,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 96743,
+    "expense": 26804
+  },
+  {
+    "userId": 1193,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 94561,
+    "expense": 29131
+  },
+  {
+    "userId": 1194,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 154090,
+    "expense": 45133
+  },
+  {
+    "userId": 1194,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 145031,
+    "expense": 39628
+  },
+  {
+    "userId": 1194,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 189945,
+    "expense": 52850
+  },
+  {
+    "userId": 1194,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 173803,
+    "expense": 51193
+  },
+  {
+    "userId": 1194,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 216835,
+    "expense": 70340
+  },
+  {
+    "userId": 1194,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 233250,
+    "expense": 67405
+  },
+  {
+    "userId": 1195,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 134821,
+    "expense": 36871
+  },
+  {
+    "userId": 1195,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 151077,
+    "expense": 42688
+  },
+  {
+    "userId": 1195,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 178015,
+    "expense": 54219
+  },
+  {
+    "userId": 1195,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 158478,
+    "expense": 50255
+  },
+  {
+    "userId": 1195,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 205416,
+    "expense": 57057
+  },
+  {
+    "userId": 1195,
+    "ageGroup": "36-45",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 199354,
+    "expense": 58962
+  },
+  {
+    "userId": 1196,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 10207,
+    "expense": 2948
+  },
+  {
+    "userId": 1196,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 10774,
+    "expense": 3677
+  },
+  {
+    "userId": 1196,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 11075,
+    "expense": 3669
+  },
+  {
+    "userId": 1196,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 13593,
+    "expense": 4131
+  },
+  {
+    "userId": 1196,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 14862,
+    "expense": 4607
+  },
+  {
+    "userId": 1196,
+    "ageGroup": "26-35",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 13389,
+    "expense": 4184
+  },
+  {
+    "userId": 1197,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 28828,
+    "expense": 8815
+  },
+  {
+    "userId": 1197,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 27490,
+    "expense": 8887
+  },
+  {
+    "userId": 1197,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 35544,
+    "expense": 10327
+  },
+  {
+    "userId": 1197,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 37127,
+    "expense": 10824
+  },
+  {
+    "userId": 1197,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 32169,
+    "expense": 10515
+  },
+  {
+    "userId": 1197,
+    "ageGroup": "36-45",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 42769,
+    "expense": 12582
+  },
+  {
+    "userId": 1198,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 1,
+    "revenue": 24122,
+    "expense": 8045
+  },
+  {
+    "userId": 1198,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 2,
+    "revenue": 27816,
+    "expense": 8679
+  },
+  {
+    "userId": 1198,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 3,
+    "revenue": 25062,
+    "expense": 8455
+  },
+  {
+    "userId": 1198,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 4,
+    "revenue": 23451,
+    "expense": 7645
+  },
+  {
+    "userId": 1198,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 5,
+    "revenue": 18383,
+    "expense": 5421
+  },
+  {
+    "userId": 1198,
+    "ageGroup": "26-35",
+    "gender": "Male",
+    "month": 6,
+    "revenue": 22016,
+    "expense": 6408
+  },
+  {
+    "userId": 1199,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 1,
+    "revenue": 11735,
+    "expense": 4267
+  },
+  {
+    "userId": 1199,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 2,
+    "revenue": 15357,
+    "expense": 5161
+  },
+  {
+    "userId": 1199,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 3,
+    "revenue": 17484,
+    "expense": 6318
+  },
+  {
+    "userId": 1199,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 4,
+    "revenue": 17517,
+    "expense": 6260
+  },
+  {
+    "userId": 1199,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 5,
+    "revenue": 18919,
+    "expense": 7059
+  },
+  {
+    "userId": 1199,
+    "ageGroup": "18-25",
+    "gender": "Female",
+    "month": 6,
+    "revenue": 21114,
+    "expense": 7713
+  }
+]
