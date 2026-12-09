@@ -13,8 +13,10 @@ services:
     envVars:
       - key: PYTHON_VERSION
         value: 3.12.7
-      - key: GEMINI_API_KEY       # optional: AI mentor
+      - key: GEMINI_API_KEY       # optional: AI mentor, skill/image analysis, explanations
         sync: false
+      - key: GEMINI_MODEL         # optional override, default gemini-2.5-flash
+        value: gemini-2.5-flash
       - key: MONGODB_URI          # optional: persistent data (e.g. MongoDB Atlas free tier)
         sync: false
       - key: RAZORPAY_KEY_ID      # optional: Razorpay test keys; demo gateway without them

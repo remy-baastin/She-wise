@@ -39,22 +39,14 @@ def get_cache_key(data):
     return hashlib.md5(json.dumps(data, sort_keys=True).encode()).hexdigest()
 
 def get_gemini_model(vision=False):
-    """Get appropriate Gemini model - try multiple models for quota availability"""
+    """Gemini model for all AI features. GEMINI_MODEL overrides the default.
+
+    Constructing a GenerativeModel never fails on its own (errors only surface
+    on the first call), so there is no point trying a list of names here.
+    """
     if not GEMINI_API_KEY:
         return None
-    # Try different models in order of preference
-    models_to_try = ["gemini-2.5-flash", "gemini-1.5-flash", "gemini-2.0-flash", "gemini-pro"]
-    
-    for model_name in models_to_try:
-        try:
-            model = genai.GenerativeModel(model_name)
-            return model
-        except Exception as e:
-            print(f"Model {model_name} not available: {e}")
-            continue
-    
-    # Fallback to default
-    return genai.GenerativeModel("gemini-2.0-flash")
+    return genai.GenerativeModel(os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash")
 
 # ==================== MOCKED AUTOMATION FUNCTIONS ====================
 
