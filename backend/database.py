@@ -17,12 +17,20 @@ class DatabaseService:
         """Connect to MongoDB"""
         try:
             mongodb_uri = os.environ.get("MONGODB_URI", "mongodb://localhost:27017/she-agent")
-            self.client = MongoClient(mongodb_uri)
+            self.client = MongoClient(mongodb_uri, serverSelectionTimeoutMS=2000)
+            self.client.admin.command("ping")
             self.db = self.client.get_database()
-            print("✅ Connected to MongoDB")
+            print("[OK] Connected to MongoDB")
         except Exception as e:
-            print(f"❌ MongoDB connection failed: {e}")
-            self.db = None
+            # No MongoDB reachable: fall back to an in-memory store so the app
+            # still runs for local demos. Data is lost when the server restarts.
+            print(f"[WARNING] MongoDB unavailable ({e.__class__.__name__}); using in-memory store")
+            try:
+                import mongomock
+                self.client = mongomock.MongoClient()
+                self.db = self.client.get_database("she-agent")
+            except ImportError:
+                self.db = None
     
     def is_connected(self):
         """Check if database is connected"""
@@ -449,3 +457,7 @@ class DatabaseService:
         except Exception as e:
             print(f"Error getting tracked application: {e}")
             return None
+
+
+# Shared instance imported by the API routes (`from database import db_service`)
+db_service = DatabaseService()

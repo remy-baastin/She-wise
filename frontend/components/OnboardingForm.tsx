@@ -4,7 +4,7 @@ import { useState, useRef, useCallback } from 'react';
 import { motion } from 'framer-motion';
 import { Upload, Camera, MapPin, Clock, Send, X, Image as ImageIcon } from 'lucide-react';
 import { v4 as uuidv4 } from 'uuid';
-import { UserData, Results } from '@/app/page';
+import { UserData, Results } from '@/types/app';
 import axios from 'axios';
 
 interface OnboardingFormProps {

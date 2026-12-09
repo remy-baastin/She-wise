@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { ArrowLeft, Sparkles, Home } from 'lucide-react';
-import { AppState } from '@/app/page';
+import { AppState } from '@/types/app';
 
 interface HeaderProps {
   appState: AppState;

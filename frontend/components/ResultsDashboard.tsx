@@ -18,7 +18,7 @@ import {
   Copy,
   Check
 } from 'lucide-react';
-import { Results, UserData } from '@/app/page';
+import { Results, UserData } from '@/types/app';
 
 interface ResultsDashboardProps {
   results: Results;

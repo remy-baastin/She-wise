@@ -114,8 +114,8 @@ export default function MySavedSchemesPanel({ userId, userProfile }: MySavedSche
         interestRate: scheme.interestRate,
         processingTime: scheme.processingTime,
         eligibilityScore: scheme.eligibilityScore,
-        location: scheme.location,
-        eligibleGender: scheme.eligibleGender,
+        location: scheme.location ?? '',
+        eligibleGender: scheme.eligibleGender ?? [],
         officialWebsite: scheme.officialWebsite
       },
       userProfile || { name: 'User' },

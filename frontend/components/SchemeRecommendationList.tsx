@@ -26,7 +26,10 @@ interface Scheme {
   schemeStatus?: string;
   eligibilityScore?: number;
   matchReason?: string;
+  benefits?: string[];
 }
+
+const toComparable = (s?: Scheme) => (s ? { ...s, benefits: s.benefits ?? [] } : null);
 
 interface SchemeRecommendationListProps {
   schemes?: Scheme[];
@@ -565,8 +568,8 @@ export default function SchemeRecommendationList({
       <SchemeComparisonModal
         isOpen={showComparisonModal}
         onClose={() => setShowComparisonModal(false)}
-        scheme1={schemes.find(s => s.id === comparingSchemes[0]) || null}
-        scheme2={schemes.find(s => s.id === comparingSchemes[1]) || null}
+        scheme1={toComparable(schemes.find(s => s.id === comparingSchemes[0]))}
+        scheme2={toComparable(schemes.find(s => s.id === comparingSchemes[1]))}
       />
 
       {/* Schemes List */}

@@ -40,6 +40,8 @@ def get_cache_key(data):
 
 def get_gemini_model(vision=False):
     """Get appropriate Gemini model - try multiple models for quota availability"""
+    if not GEMINI_API_KEY:
+        return None
     # Try different models in order of preference
     models_to_try = ["gemini-2.5-flash", "gemini-1.5-flash", "gemini-2.0-flash", "gemini-pro"]
     
@@ -239,6 +241,8 @@ def analyze_skill():
             return jsonify(cached_responses[cache_key])
         
         model = get_gemini_model()
+        if not model:
+            return jsonify({"error": "AI is not configured: set GEMINI_API_KEY in backend/.env"}), 503
         prompt = SKILL_ANALYSIS_PROMPT.format(
             user_input=user_input,
             location_type=location_type,
@@ -279,6 +283,8 @@ def analyze_image():
             return jsonify({"error": "No image provided"}), 400
         
         model = get_gemini_model(vision=True)
+        if not model:
+            return jsonify({"error": "AI is not configured: set GEMINI_API_KEY in backend/.env"}), 503
         
         # Prepare image for Gemini
         if ',' in image_data:
@@ -325,6 +331,8 @@ def generate_income_plan():
             return jsonify(cached)
         
         model = get_gemini_model()
+        if not model:
+            return jsonify({"error": "AI is not configured: set GEMINI_API_KEY in backend/.env"}), 503
         prompt = INCOME_PLAN_PROMPT.format(
             skill=skill,
             skill_level=skill_level,
@@ -423,6 +431,8 @@ def mentor_feedback():
         })
         
         model = get_gemini_model()
+        if not model:
+            return jsonify({"error": "AI is not configured: set GEMINI_API_KEY in backend/.env"}), 503
         prompt = MENTOR_FEEDBACK_PROMPT.format(
             persona=json.dumps(persona),
             question=question,
@@ -461,6 +471,8 @@ def mentor_chat():
             }), 200
         
         model = get_gemini_model()
+        if not model:
+            return jsonify({"error": "AI is not configured: set GEMINI_API_KEY in backend/.env"}), 503
         
         # Build context from profile
         context = ""
@@ -705,6 +717,8 @@ def complete_onboarding():
         if GEMINI_API_KEY:
             try:
                 model = get_gemini_model()
+                if not model:
+                    return jsonify({"error": "AI is not configured: set GEMINI_API_KEY in backend/.env"}), 503
                 print(f"Using Gemini model: {model.model_name}")
                 
                 skill_prompt = SKILL_ANALYSIS_PROMPT.format(

@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Send, ArrowLeft, Sparkles, User } from 'lucide-react';
-import { Results, UserData } from '@/app/page';
+import { Results, UserData } from '@/types/app';
 import axios from 'axios';
 
 interface MentorChatProps {

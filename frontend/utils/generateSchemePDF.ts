@@ -222,7 +222,7 @@ export function generateSchemePDF(
   yPosition += 10;
   
   // Draw eligibility score with color coding
-  const scoreColor = eligibilityScore >= 75 
+  const scoreColor: [number, number, number] = eligibilityScore >= 75 
     ? [34, 197, 94]   // Green
     : eligibilityScore >= 50 
     ? [234, 179, 8]   // Yellow
