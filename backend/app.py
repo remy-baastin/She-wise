@@ -38,15 +38,46 @@ def get_cache_key(data):
     """Generate cache key for response caching"""
     return hashlib.md5(json.dumps(data, sort_keys=True).encode()).hexdigest()
 
-def get_gemini_model(vision=False):
-    """Gemini model for all AI features. GEMINI_MODEL overrides the default.
+# Preferred models, newest first. Google retires model names for new keys, so
+# the first one this key can actually call is picked once and cached.
+GEMINI_PREFERENCE = ["gemini-3.5-flash", "gemini-3-flash", "gemini-3.5-flash-lite",
+                     "gemini-3-flash-lite", "gemini-2.5-flash", "gemini-2.0-flash"]
+_gemini_model_name = None
 
-    Constructing a GenerativeModel never fails on its own (errors only surface
-    on the first call), so there is no point trying a list of names here.
-    """
+
+def resolve_gemini_model_name():
+    """GEMINI_MODEL if set (and not 'auto'), else the best model the key can use."""
+    global _gemini_model_name
+    if _gemini_model_name:
+        return _gemini_model_name
+    wanted = (os.environ.get("GEMINI_MODEL") or "auto").strip()
+    candidates = ([wanted] if wanted != "auto" else []) + GEMINI_PREFERENCE
+    try:
+        listed = [m.name.split("/")[-1] for m in genai.list_models()
+                  if "generateContent" in getattr(m, "supported_generation_methods", [])]
+        ordered = [c for c in candidates if c in listed]
+        ordered += sorted((n for n in listed if "flash" in n and n not in ordered), reverse=True)
+    except Exception as e:
+        print(f"[gemini] could not list models: {e}")
+        ordered = candidates
+    for name in ordered:
+        try:
+            genai.GenerativeModel(name).generate_content(
+                "Reply with OK", generation_config={"max_output_tokens": 8})
+            _gemini_model_name = name
+            print(f"[gemini] using {name}")
+            return name
+        except Exception as e:
+            print(f"[gemini] {name} unavailable: {str(e)[:120]}")
+    return None
+
+
+def get_gemini_model(vision=False):
+    """Gemini model for all AI features, or None if no key / no usable model."""
     if not GEMINI_API_KEY:
         return None
-    return genai.GenerativeModel(os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash")
+    name = resolve_gemini_model_name()
+    return genai.GenerativeModel(name) if name else None
 
 # ==================== MOCKED AUTOMATION FUNCTIONS ====================
 
@@ -214,7 +245,8 @@ def health_check():
     return jsonify({
         "status": "healthy",
         "service": "SHE-AGENT",
-        "gemini_configured": bool(GEMINI_API_KEY)
+        "gemini_configured": bool(GEMINI_API_KEY),
+        "gemini_model": _gemini_model_name
     })
 
 @app.route('/api/analyze-skill', methods=['POST'])
