@@ -34,3 +34,7 @@ Thumbs.db
 
 ## TypeScript build cache
 *.tsbuildinfo
+
+## Static export
+out/
+.wrangler/

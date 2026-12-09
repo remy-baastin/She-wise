@@ -78,6 +78,17 @@ Without a Gemini key, the profile, dashboard, business guide and schemes all wor
 
 Docker: `docker-compose up` builds both services, with nginx in front.
 
+## Deploy
+
+Live: **https://she-wise.pages.dev** (marketplace at `/market/`).
+
+| Part | Where | How |
+|---|---|---|
+| Frontend | Cloudflare Pages | `cd frontend; $env:STATIC_EXPORT="1"; npm run build; npx wrangler pages deploy` (static export; `functions/api/[[path]].js` proxies `/api/*` to the backend) |
+| API | Render free web service | `render.yaml` Blueprint; set `BACKEND_URL` in `frontend/wrangler.toml` to the Render URL |
+
+The free Render instance sleeps after 15 minutes idle, so the first request after a pause takes about a minute.
+
 ## Layout
 
 ```

@@ -3,7 +3,7 @@
  * Real data loading from backend for frontend components
  */
 
-const API_BASE_URL = process.env.REACT_APP_API_URL || 'http://localhost:5000/api/v2';
+const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || '/api/v2';
 
 // Type definitions
 interface UserProfile {

@@ -35,7 +35,7 @@ export function ProductCardView({
 }) {
   return (
     <Link
-      href={`/market/product/${product.id}`}
+      href={`/market/product?id=${product.id}`}
       className="bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-md transition-shadow flex flex-col"
     >
       <ProductArt category={product.category} />

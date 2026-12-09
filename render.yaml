@@ -1,0 +1,23 @@
+# Render Blueprint for the WISE API: New > Blueprint > pick this repo.
+# The frontend is a static export on Cloudflare Pages (frontend/wrangler.toml).
+services:
+  - type: web
+    name: she-wise-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    # one worker: the demo marketplace keeps its data in memory when no MongoDB is set
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 120
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: GEMINI_API_KEY       # optional: AI mentor
+        sync: false
+      - key: MONGODB_URI          # optional: persistent data (e.g. MongoDB Atlas free tier)
+        sync: false
+      - key: RAZORPAY_KEY_ID      # optional: Razorpay test keys; demo gateway without them
+        sync: false
+      - key: RAZORPAY_KEY_SECRET
+        sync: false

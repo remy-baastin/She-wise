@@ -1,7 +1,7 @@
 'use client';
 
-import { useEffect, useState } from 'react';
-import { useParams, useRouter } from 'next/navigation';
+import { Suspense, useEffect, useState } from 'react';
+import { useRouter, useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import { Bookmark, Clock, MapPin, Package, ShoppingCart, Star } from 'lucide-react';
 import { addToCart, api, inr, logEvent, Product, ProducerCard } from '@/lib/market';
@@ -14,8 +14,8 @@ interface Detail {
   similar: { product: Product; producer: ProducerCard; score: number }[];
 }
 
-export default function ProductPage() {
-  const { id } = useParams<{ id: string }>();
+function ProductInner() {
+  const id = useSearchParams().get('id') || '';
   const router = useRouter();
   const account = useAccount();
   const [data, setData] = useState<Detail | null>(null);
@@ -115,5 +115,13 @@ export default function ProductPage() {
       )}
       <Link href="/market" className="text-sm text-purple-700">← Back to shop</Link>
     </div>
+  );
+}
+
+export default function ProductPage() {
+  return (
+    <Suspense fallback={<div className="text-gray-500">Loading…</div>}>
+      <ProductInner />
+    </Suspense>
   );
 }
