@@ -56,6 +56,9 @@ export default function Home() {
               <Link href="/ai-mentor" className="text-gray-600 hover:text-purple-600 font-medium transition-colors">
                 {t('nav.aiMentor')}
               </Link>
+              <Link href="/market" className="text-purple-700 hover:text-pink-600 font-semibold transition-colors">
+                Marketplace
+              </Link>
               
               {/* Language Selector */}
               <div className="relative">

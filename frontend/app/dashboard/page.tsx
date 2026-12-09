@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { useRouter } from 'next/navigation';
-import { AlertCircle, DollarSign, MessageCircle, Users } from 'lucide-react';
+import { AlertCircle, DollarSign, MessageCircle, Store, Users } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import '@/lib/i18n';
 import { getSavedLanguage } from '@/lib/i18n';
@@ -131,7 +131,7 @@ export default function DashboardPage() {
               </motion.div>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 onClick={() => router.push('/schemes')}
@@ -150,6 +150,16 @@ export default function DashboardPage() {
                 <MessageCircle className="w-10 h-10 text-purple-600 mb-3" />
                 <h4 className="font-bold text-gray-900 mb-2">AI Mentor</h4>
                 <p className="text-sm text-gray-600">Get personalized advice</p>
+              </motion.button>
+
+              <motion.button
+                whileHover={{ scale: 1.05 }}
+                onClick={() => router.push('/market')}
+                className="bg-white rounded-xl shadow-md p-6 text-left hover:shadow-xl transition-all"
+              >
+                <Store className="w-10 h-10 text-pink-600 mb-3" />
+                <h4 className="font-bold text-gray-900 mb-2">Marketplace</h4>
+                <p className="text-sm text-gray-600">Sell, find bulk buyers and investors</p>
               </motion.button>
 
               <motion.button

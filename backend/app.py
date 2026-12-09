@@ -1316,6 +1316,10 @@ except ImportError as e:
     print(f"[WARNING] Could not register API V2 routes: {e}")
     print("[WARNING] Continuing with legacy routes only")
 
+# ==================== MARKETPLACE ROUTES ====================
+from marketplace import market as market_blueprint
+app.register_blueprint(market_blueprint)
+
 if __name__ == '__main__':
     print("[INFO] Starting SHE-AGENT Backend Server on http://localhost:5000")
     print("[INFO] Strategist endpoints: /api/strategist/analyze, /api/strategist/recommendations/<user_id>")
